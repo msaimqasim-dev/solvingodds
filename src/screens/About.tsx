@@ -166,7 +166,7 @@ export function About() {
 
           <div className="mt-7 grid grid-cols-1 gap-6 lg:mt-9 lg:grid-cols-12 lg:items-end">
             <p className="about-hero-copy hidden font-mono text-[0.68rem] uppercase tracking-[0.15em] text-[#A8AEA8] lg:col-span-4 lg:block">
-              CREATIVE, DIGITAL &amp; BUSINESS SUPPORT
+              INDEPENDENT DIGITAL STUDIO
             </p>
             <p className="about-hero-copy type-lead max-w-2xl leading-[1.62] text-white/82 lg:col-span-8">
               {hero.description}
@@ -200,7 +200,7 @@ export function About() {
                   aria-hidden="true"
                   className="h-1.5 w-1.5 rounded-[1px] bg-[#B7F536]"
                 />
-                <span>[01 — 03] DISCIPLINES</span>
+                <span>[01 — {String(ABOUT_PAGE.expertise.items.length).padStart(2, "0")}] DISCIPLINES</span>
               </span>
             </figcaption>
           </figure>

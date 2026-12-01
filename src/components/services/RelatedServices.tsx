@@ -13,14 +13,14 @@ export function RelatedServices({ currentSlug }: { currentSlug: string }) {
     >
       <div className="so-container">
         <div className="service-section-top">
-          <EditorialTag tone="light">EXPLORE OTHER SERVICES</EditorialTag>
+          <EditorialTag tone="light">EXPLORE OUR OTHER SERVICE</EditorialTag>
           <span className="service-index">
             DIFFERENT SKILLS. ONE DIRECTION.
           </span>
         </div>
         <EditorialHeading
           id="related-services-heading"
-          lines={["What else is", "on your horizon?"]}
+          lines={["Explore our other", "studio discipline."]}
           className="mt-10"
         />
         <div className="related-services-grid">

@@ -9,13 +9,13 @@ const web3FormsEndpoint = "https://api.web3forms.com/submit";
 const routes = [
   {
     path: "/",
-    headline: "Turning complexity into opportunity.",
-    title: "SolvingOdds — Creative, Digital & Business Support Agency",
+    headline: "Design that stands out. Development that delivers.",
+    title: "SolvingOdds — Independent Digital Studio | Web Design & Development",
   },
   {
     path: "/services",
     headline: "Different challenges. One place for solutions.",
-    title: "Our Services | Web, Social Media & Medical Billing | SolvingOdds",
+    title: "Web Design & Creative Services | SolvingOdds",
   },
   {
     path: "/services/web-design-development",
@@ -25,12 +25,7 @@ const routes = [
   {
     path: "/services/social-media-services",
     headline: "Make your brand part of the conversation.",
-    title: "Social Media Services | SolvingOdds",
-  },
-  {
-    path: "/services/medical-billing",
-    headline: "Simplifying the business side of healthcare.",
-    title: "Medical Billing & Revenue Cycle Support | SolvingOdds",
+    title: "Social Media & Creative Services | SolvingOdds",
   },
   {
     path: "/about",
@@ -43,6 +38,7 @@ const routes = [
     title: "Contact Us | SolvingOdds",
   },
 ];
+routes.push({ path: "/privacy-policy", headline: "Privacy Policy", title: "Privacy Policy | SolvingOdds" });
 const validPaths = new Set(routes.map((route) => route.path));
 const missingPaths = ["/services/not-a-service", "/portfolio"];
 const consoleErrors = [];
@@ -178,6 +174,7 @@ async function loadImages(page) {
     // Homepage: exactly three demo projects, safe external-link behavior.
     await page.setViewportSize({ width: 1440, height: 1000 });
     await ready(page, "/");
+    assert.equal(await page.locator(".service-row").count(), 2);
     assert.equal(await page.locator(".work-card").count(), 3);
     assert.equal(await page.locator('main a[href="#"]').count(), 0);
     for (const card of await page.locator(".work-card").all()) {
@@ -205,11 +202,10 @@ async function loadImages(page) {
     await homeFaq.click();
     assert.equal(await homeFaq.getAttribute("aria-expanded"), "false");
 
-    // Service detail template: offerings, FAQ, related links (all three slugs).
+    // Service detail template: offerings, FAQ, related links (both slugs).
     for (const slug of [
       "web-design-development",
       "social-media-services",
-      "medical-billing",
     ]) {
       await ready(page, `/services/${slug}`);
       assert.equal(
@@ -218,7 +214,7 @@ async function loadImages(page) {
       );
       assert.equal(
         await page.locator(".service-offering-button").count(),
-        slug === "medical-billing" ? 10 : 4,
+        4,
       );
       for (const button of await page
         .locator(".service-offering-button")
@@ -235,14 +231,13 @@ async function loadImages(page) {
       assert.equal(await faq.getAttribute("aria-expanded"), "true");
       await faq.click();
       assert.equal(await faq.getAttribute("aria-expanded"), "false");
-      assert.equal(await page.locator(".related-service-link").count(), 2);
+      assert.equal(await page.locator(".related-service-link").count(), 1);
     }
 
     // Service-to-contact preselection for every service CTA path.
     for (const slug of [
       "web-design-development",
       "social-media-services",
-      "medical-billing",
     ]) {
       await ready(page, `/services/${slug}`);
       await page.locator(".service-conversion a").click();
@@ -258,7 +253,6 @@ async function loadImages(page) {
     for (const slug of [
       "web-design-development",
       "social-media-services",
-      "medical-billing",
     ]) {
       await page.locator(`main a[href="/services/${slug}"]`).first().click();
       await page.waitForURL(`**/services/${slug}`);
@@ -268,6 +262,13 @@ async function loadImages(page) {
 
     // Contact: validation blocks delivery, errors are announced, input kept.
     await ready(page, "/contact");
+    assert.deepEqual(
+      await page.locator("#contact-service option").evaluateAll((options) =>
+        options.map((option) => option.value).filter(Boolean),
+      ),
+      ["web-design-development", "social-media-services", "multiple-services", "general-inquiry"],
+    );
+    assert.equal(await page.locator('#contact-privacy-notice a[href="/privacy-policy"]').count(), 1);
     let contactCalls = 0;
     page.on("request", (request) => {
       if (request.url() === web3FormsEndpoint) contactCalls += 1;
@@ -357,11 +358,11 @@ async function loadImages(page) {
     await page
       .getByRole("button", { name: "Toggle mobile services submenu" })
       .click();
-    assert.equal(await page.locator("#mobile-services-submenu a").count(), 4);
+    assert.equal(await page.locator("#mobile-services-submenu a").count(), 3);
     await page
-      .locator('#mobile-services-submenu a[href="/services/medical-billing"]')
+      .locator('#mobile-services-submenu a[href="/services/social-media-services"]')
       .click();
-    await page.waitForURL("**/services/medical-billing");
+    await page.waitForURL("**/services/social-media-services");
     assert.equal(
       await page
         .getByRole("button", { name: "Open navigation menu", exact: true })
@@ -369,7 +370,7 @@ async function loadImages(page) {
       1,
     );
     await page.reload({ waitUntil: "domcontentloaded" });
-    await page.locator('[data-service="medical-billing"]').waitFor();
+    await page.locator('[data-service="social-media-services"]').waitFor();
     await page
       .getByRole("button", { name: "Open navigation menu", exact: true })
       .click();
@@ -410,7 +411,7 @@ async function loadImages(page) {
     await toggle.focus();
     await page.keyboard.press("ArrowDown");
     assert.equal(await toggle.getAttribute("aria-expanded"), "true");
-    assert.equal(await page.locator("#desktop-services-submenu a").count(), 4);
+    assert.equal(await page.locator("#desktop-services-submenu a").count(), 3);
     await page
       .locator(
         '#desktop-services-submenu a[href="/services/web-design-development"]',
@@ -462,7 +463,7 @@ async function loadImages(page) {
       fullPage: true,
     });
     await page.setViewportSize({ width: 390, height: 844 });
-    await ready(page, "/services/medical-billing");
+    await ready(page, "/services/social-media-services");
     await loadImages(page);
     await page.evaluate(() => window.scrollTo(0, 0));
     await page.waitForTimeout(100);
@@ -523,11 +524,11 @@ async function loadImages(page) {
     const fallbackContext = await browser.newContext({
       reducedMotion: "reduce",
     });
-    await fallbackContext.route("**/images/services/billing/introduction-clinic.webp", (route) =>
+    await fallbackContext.route("**/images/services/social/introduction-planning.webp", (route) =>
       route.abort(),
     );
     const fallbackPage = await fallbackContext.newPage();
-    await ready(fallbackPage, "/services/medical-billing");
+    await ready(fallbackPage, "/services/social-media-services");
     await fallbackPage
       .locator(".service-introduction-image")
       .scrollIntoViewIfNeeded();
@@ -567,7 +568,7 @@ async function loadImages(page) {
         inquiry = route.request().postDataJSON();
         await route.fulfill({ headers, json: { success: accepted } });
       });
-      await ready(deliveryPage, "/contact?service=medical-billing");
+      await ready(deliveryPage, "/contact?service=social-media-services");
       await deliveryPage.fill("#contact-full-name", "QA Tester");
       await deliveryPage.fill("#contact-email", "qa@example.com");
       await deliveryPage.fill("#contact-message", "Testing the contact confirmation after a successful provider response.");
@@ -594,7 +595,7 @@ async function loadImages(page) {
       viewport: { width: 1440, height: 1000 },
     });
     const vitalsPage = await vitalsContext.newPage();
-    for (const path of ["/", "/services/medical-billing"]) {
+    for (const path of ["/", "/services/social-media-services"]) {
       await vitalsPage.goto(base + path, { waitUntil: "networkidle" });
       await vitalsPage.waitForTimeout(1200);
       const sample = await vitalsPage.evaluate(

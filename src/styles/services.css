@@ -668,6 +668,9 @@
   gap: 2.5rem;
   margin-top: 3.5rem;
 }
+.related-services-grid:has(> :only-child) {
+  grid-template-columns: minmax(0, 46rem);
+}
 .related-service-link {
   min-width: 0;
   display: block;
@@ -751,11 +754,6 @@
 .service-cta-bottom p {
   font-size: var(--text-lead);
   line-height: 1.65;
-}
-.service-cta-bottom .service-inquiry-note {
-  margin-top: 1.25rem;
-  font-size: 0.78rem;
-  line-height: 1.6;
 }
 
 @keyframes serviceImageIn {

@@ -28,13 +28,13 @@ export const ABOUT_PAGE = {
   seo: {
     title: "About Us | SolvingOdds",
     description:
-      "SolvingOdds brings together website design and development, social media services, and medical billing support with clarity, creativity, and practical purpose.",
+      "Meet SolvingOdds, a founder-led independent digital studio for web design, development, and creative social media work.",
   },
   hero: {
     eyebrow: "ABOUT SOLVINGODDS",
     headlineLines: ["Different perspectives.", "One purpose."],
     description:
-      "SolvingOdds brings together creative digital services and specialized business support to help organizations address challenges with clarity, creativity, and practical solutions.",
+      "SolvingOdds is a founder-led independent digital studio. We work directly with clients to design modern websites and create purposeful digital content.",
     image: {
       src: "/images/about/hero-creative-team.webp",
       alt: "Creative team meeting in a modern studio",
@@ -47,8 +47,8 @@ export const ABOUT_PAGE = {
     eyebrow: "OUR STORY",
     headlineLines: ["Built around solving", "what matters."],
     paragraphs: [
-      "SolvingOdds is an agency bringing together website design and development, social media services, and medical billing support.",
-      "Our approach starts with understanding what a business needs. From there, we focus on creating clear, purposeful solutions rather than making things unnecessarily complicated.",
+      "We built SolvingOdds around direct collaboration. You work with the founder to define the goals, shape the creative direction, and review the work as it develops.",
+      "We start by listening to what your business needs. Then we agree on a scope, make the work visible at each stage, and keep communication straightforward.",
     ],
     primaryImage: {
       src: "/images/about/story-brainstorming.webp",
@@ -88,7 +88,7 @@ export const ABOUT_PAGE = {
       {
         number: "02",
         slug: "social-media-services",
-        title: "Social Media Services",
+        title: "Social Media & Creative Services",
         discipline: "BRAND COMMUNICATION",
         description:
           "Creative content, visual communication, and social media management for a consistent online presence.",
@@ -99,22 +99,6 @@ export const ABOUT_PAGE = {
           aspect: "16 / 10",
           credit: "Pexels",
           fallbackLabel: "Film crew working behind the scenes",
-        },
-      },
-      {
-        number: "03",
-        slug: "medical-billing",
-        title: "Medical Billing Services",
-        discipline: "REVENUE CYCLE SUPPORT",
-        description:
-          "Administrative revenue cycle support covering provider enrollment, billing, claim production, and accounts receivable work.",
-        href: servicePath("medical-billing"),
-        image: {
-          src: "/images/about/expertise-billing-documents.webp",
-          alt: "Person holding paperwork",
-          aspect: "16 / 10",
-          credit: "Pexels",
-          fallbackLabel: "Person holding paperwork",
         },
       },
     ] as AboutExpertiseItem[],
@@ -147,7 +131,7 @@ export const ABOUT_PAGE = {
     eyebrow: "HOW WE THINK",
     headlineLines: ["A simpler way", "forward."],
     intro:
-      "Whether a project involves building a website, shaping social communication, or organizing healthcare billing workflows, our work follows four grounded stages.",
+      "Website and creative projects follow four stages, with clear decisions and review points agreed together.",
     image: {
       src: "/images/about/approach-planning.webp",
       alt: "Technical plan beside a tablet and laptop",
@@ -174,7 +158,7 @@ export const ABOUT_PAGE = {
         number: "03",
         title: "Create & Execute",
         description:
-          "We move into focused delivery—designing, developing, producing content, or supporting agreed billing workflows.",
+          "We design, develop, or create content and share the work with you for feedback at agreed milestones.",
         cue: "Focused Delivery",
       },
       {

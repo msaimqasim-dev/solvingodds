@@ -11,6 +11,7 @@ const config: NextConfig = {
         destination: "https://solvingodds.com/:path*",
         permanent: true,
       },
+      { source: "/services/medical-billing", destination: "/services", permanent: true },
     ];
   },
 };

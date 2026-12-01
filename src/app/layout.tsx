@@ -12,7 +12,7 @@ export const viewport: Viewport = { themeColor: "#151817" };
 const schema = {
   "@context": "https://schema.org",
   "@graph": [
-    { "@type": "Organization", "@id": siteUrl.href + "#organization", name: BRAND.name, url: siteUrl.href },
+    { "@type": "Organization", "@id": siteUrl.href + "#organization", name: BRAND.name, url: siteUrl.href, description: BRAND.footerSummary },
     { "@type": "WebSite", "@id": siteUrl.href + "#website", name: BRAND.name, url: siteUrl.href, publisher: { "@id": siteUrl.href + "#organization" } },
   ],
 };

@@ -140,12 +140,12 @@ export function Hero() {
             className="hero-meta hidden items-center gap-2 font-mono text-[0.7rem] uppercase tracking-[0.16em] text-white/50 sm:inline-flex"
           >
             <span className="text-[#B7F536]">+</span>
-            <span>SOLVINGODDS / [01—03]</span>
+            <span>SOLVINGODDS / [01—{HERO_CONTENT.serviceLabels[HERO_CONTENT.serviceLabels.length - 1]?.number}]</span>
           </p>
         </div>
 
         {/* Oversized Editorial Headline (Single H1 on Page) */}
-        <h1 className="heading-hero mt-6 max-w-[18ch] text-white sm:mt-7">
+        <h1 className="heading-hero mt-6 max-w-[18ch] text-white sm:mt-7 lg:max-w-none">
           {HERO_CONTENT.headlineLines.map((line, index) => (
             <span key={line} className="line-mask">
               <span className="hero-line line-inner">
@@ -185,14 +185,14 @@ export function Hero() {
         </div>
       </div>
 
-      {/* Bottom Service Pillars Strip & Scroll Cue */}
+      {/* Bottom Service Strip & Scroll Cue */}
       <div className="so-container relative z-10 pb-6 sm:pb-8">
         <div className="hero-divider divider-draw h-px w-full bg-white/18" />
 
         <div className="mt-5 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
           <ul
-            aria-label="Core service pillars"
-            className="grid grid-cols-1 gap-2.5 sm:grid-cols-3 sm:gap-6 lg:gap-10"
+            aria-label="Studio services"
+            className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 sm:gap-6 lg:gap-10"
           >
             {HERO_CONTENT.serviceLabels.map((pillar) => (
               <li key={pillar.number} className="hero-pillar">
@@ -213,7 +213,7 @@ export function Hero() {
 
           <a
             href="#about"
-            aria-label="Scroll to agency introduction"
+            aria-label="Scroll to studio introduction"
             onClick={(e) => scrollToAnchor("#about", e)}
             className="hero-pillar hidden items-center gap-3 self-end text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[#A8AEA8] transition-colors hover:text-white lg:inline-flex"
           >

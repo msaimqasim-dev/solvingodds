@@ -225,10 +225,6 @@ export function Contact({ queryService }: { queryService: ContactServiceValue | 
     });
   };
 
-  const isMedicalContext =
-    values.service === "medical-billing" ||
-    values.service === "multiple-services";
-
   const inputBaseClass =
     "mt-2.5 block w-full rounded-[2px] border bg-white px-4 text-[0.98rem] text-[#151817] placeholder:text-[#525852]/65 transition-colors duration-200 focus:border-[#151817] focus:outline-2 focus:outline-offset-2 focus:outline-[#151817] disabled:cursor-not-allowed disabled:opacity-60";
 
@@ -412,7 +408,7 @@ export function Contact({ queryService }: { queryService: ContactServiceValue | 
                   ref={formRef}
                   onSubmit={handleSubmit}
                   noValidate
-                  aria-describedby="medical-inquiry-notice"
+                  aria-describedby="contact-privacy-notice"
                   className="space-y-6 rounded-[2px] border border-[#151817]/13 bg-white/65 p-6 sm:p-9 lg:p-10"
                 >
                   {/* Submission Status Banner (Error / Unconfigured / Validation / Duplicate) */}
@@ -681,8 +677,8 @@ export function Contact({ queryService }: { queryService: ContactServiceValue | 
                       aria-invalid={Boolean(errors.message)}
                       aria-describedby={
                         errors.message
-                          ? "contact-message-error medical-inquiry-notice"
-                          : "medical-inquiry-notice"
+                          ? "contact-message-error contact-privacy-notice"
+                          : "contact-privacy-notice"
                       }
                       className={`${inputBaseClass} min-h-[9.5rem] resize-y py-3.5 leading-[1.6] ${fieldBorderClass("message")}`}
                     />
@@ -697,16 +693,13 @@ export function Contact({ queryService }: { queryService: ContactServiceValue | 
                     )}
                   </div>
 
-                  {/* Required Medical Billing & Privacy Safety Notice */}
+                  {/* Privacy notice */}
                   <div
-                    id="medical-inquiry-notice"
-                    className={`rounded-[2px] border px-4 py-3 text-[0.82rem] leading-[1.55] transition-colors ${
-                      isMedicalContext
-                        ? "border-[#151817]/35 bg-[#F6F7F2] font-medium text-[#151817]"
-                        : "border-[#151817]/14 bg-[#F6F7F2]/80 text-[#525852]"
-                    }`}
+                    id="contact-privacy-notice"
+                    className="rounded-[2px] border border-[#151817]/14 bg-[#F6F7F2]/80 px-4 py-3 text-[0.82rem] leading-[1.55] text-[#525852]"
                   >
-                    {form.medicalSafetyNotice}
+                    {form.privacyNotice}{" "}
+                    <SiteLink href="/privacy-policy" className="font-semibold underline underline-offset-2">Privacy Policy</SiteLink>
                   </div>
 
                   {/* Submit Action */}

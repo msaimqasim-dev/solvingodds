@@ -1,7 +1,6 @@
 export type ContactServiceValue =
   | "web-design-development"
   | "social-media-services"
-  | "medical-billing"
   | "multiple-services"
   | "general-inquiry";
 
@@ -17,11 +16,7 @@ export const CONTACT_SERVICE_OPTIONS: ContactServiceOption[] = [
   },
   {
     value: "social-media-services",
-    label: "Social Media Services",
-  },
-  {
-    value: "medical-billing",
-    label: "Medical Billing Services",
+    label: "Social Media & Creative Services",
   },
   {
     value: "multiple-services",
@@ -43,10 +38,6 @@ const QUERY_SERVICE_ALIASES: Record<string, ContactServiceValue> = {
   "social-media": "social-media-services",
   social: "social-media-services",
   "service-02": "social-media-services",
-  "medical-billing": "medical-billing",
-  "medical-billing-services": "medical-billing",
-  billing: "medical-billing",
-  "service-03": "medical-billing",
   "multiple-services": "multiple-services",
   multiple: "multiple-services",
   "general-inquiry": "general-inquiry",
@@ -58,7 +49,7 @@ export function resolveServiceFromQuery(
 ): ContactServiceValue | "" {
   if (!rawValue) return "";
   const normalized = rawValue.trim().toLowerCase();
-  return QUERY_SERVICE_ALIASES[normalized] ?? "";
+  return Object.prototype.hasOwnProperty.call(QUERY_SERVICE_ALIASES, normalized) ? QUERY_SERVICE_ALIASES[normalized] : "";
 }
 
 export function getServiceLabelByValue(value: ContactServiceValue): string {
@@ -77,13 +68,13 @@ export const CONTACT_PAGE = {
   seo: {
     title: "Contact Us | SolvingOdds",
     description:
-      "Start a conversation with SolvingOdds about website design and development, social media services, or medical billing support.",
+      "Talk to SolvingOdds about a website build, redesign, or social media and creative project.",
   },
   hero: {
     eyebrow: "GET IN TOUCH",
     headlineLines: ["Good things start", "with a conversation."],
     description:
-      "Whether you're planning a new website, looking for social media support, or exploring medical billing services, tell us what you need.",
+      "Tell us about the website you want to build or redesign, or the creative work your brand needs.",
   },
   form: {
     eyebrow: "PROJECT INQUIRY",
@@ -92,8 +83,8 @@ export const CONTACT_PAGE = {
       "Share a few details, and we'll have a better understanding of how we can help.",
     submitLabel: "Send Inquiry",
     submittingLabel: "Sending Inquiry...",
-    medicalSafetyNotice:
-      "Please do not include patient information or sensitive medical details in your message.",
+    privacyNotice:
+      "Please do not include passwords, payment information, or other sensitive personal information in your inquiry.",
   },
   faq: {
     eyebrow: "BEFORE YOU REACH OUT",
@@ -104,12 +95,12 @@ export const CONTACT_PAGE = {
       {
         question: "What information should I include in my inquiry?",
         answer:
-          "Share which service you are interested in, a short overview of your business or practice, and what you would like to accomplish. If you already have a website or active social accounts relevant to the request, you are welcome to mention them.",
+          "Share which service you are interested in, a short overview of your business, and what you would like to accomplish. If you already have a website or active social accounts relevant to the request, you are welcome to mention them.",
       },
       {
         question: "Can I inquire about more than one service?",
         answer:
-          "Yes. Choose Multiple Services in the form dropdown and briefly note which combination of web design and development, social media services, or medical billing support you would like to discuss.",
+          "Yes. Choose Multiple Services in the form dropdown and briefly note which combination of web design and development and social media and creative services you would like to discuss.",
       },
       {
         question: "Can I discuss a website redesign?",
@@ -117,10 +108,8 @@ export const CONTACT_PAGE = {
           "Yes. Select Web Design & Development, include your current website URL if available, and describe what is not working today or what you would like the redesigned website to achieve.",
       },
       {
-        question:
-          "Can healthcare practices inquire about medical billing support?",
-        answer:
-          "Yes. Select Medical Billing Services and describe the administrative support your practice is exploring, such as provider credentialing and enrollment, medical billing, claim production, or accounts receivable follow-up. Please do not include patient information or sensitive medical details in your message.",
+        question: "What happens after I send an inquiry?",
+        answer: "We review what you share and use your reply address to discuss the project and agree on a practical next step.",
       },
     ],
   },

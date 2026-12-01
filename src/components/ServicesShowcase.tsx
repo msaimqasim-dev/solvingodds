@@ -186,7 +186,7 @@ export function ServicesShowcase() {
               aria-hidden="true"
               className="hidden font-mono text-[0.7rem] uppercase tracking-[0.15em] text-[#A8AEA8] sm:inline"
             >
-              [03 PILLARS]
+              [{String(SERVICES_CONTENT.items.length).padStart(2, "0")} DISCIPLINES]
             </span>
           </div>
 
@@ -238,7 +238,7 @@ export function ServicesShowcase() {
           </div>
         </div>
 
-        {/* Interactive Service Rows: 01 / 02 / 03 */}
+        {/* Interactive service rows */}
         <div className="mt-14 sm:mt-20 lg:mt-24">
           {SERVICES_CONTENT.items.map((service) => {
             const isHovered = hoveredId === service.id;
@@ -406,7 +406,7 @@ export function ServicesShowcase() {
                               : "bg-[#151817]/80 text-white/80"
                           }`}
                         >
-                          {service.number} / 03
+                          {service.number} / {String(SERVICES_CONTENT.items.length).padStart(2, "0")}
                         </div>
                       </div>
                     </div>

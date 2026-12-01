@@ -18,7 +18,7 @@ export function Header({ pathname }: { pathname: string }) {
       ? "/about"
       : pathname === "/contact"
         ? "/contact"
-        : "/";
+        : pathname === "/" ? "/" : "";
   const [activeHref, setActiveHref] = useState(routeActiveHref);
   const [menuOpen, setMenuOpen] = useState(false);
   const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
@@ -418,11 +418,11 @@ export function Header({ pathname }: { pathname: string }) {
             })}
           </nav>
 
-          {/* Service Pillars + Mobile CTA */}
+          {/* Studio Services + Mobile CTA */}
           <div className="space-y-6">
             <div>
               <p className="text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[#A8AEA8]">
-                Service Pillars
+                Studio Services
               </p>
               <div className="mt-2.5 flex flex-col gap-1.5 text-sm text-white/80">
                 {SERVICE_LIST.map((service) => (

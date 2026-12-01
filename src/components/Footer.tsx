@@ -16,6 +16,7 @@ const FOOTER_NAV = [
   { label: "Our Work", href: "/#work" },
   { label: "About Us", href: "/about" },
   { label: "Contact", href: "/contact" },
+  { label: "Privacy Policy", href: "/privacy-policy" },
 ];
 
 export function Footer({ pathname }: { pathname: string }) {
@@ -73,7 +74,7 @@ export function Footer({ pathname }: { pathname: string }) {
       <div className="so-container">
         {/* Editorial Upper Grid */}
         <div className="grid grid-cols-1 gap-12 border-b border-white/14 pb-14 sm:grid-cols-2 lg:grid-cols-12 lg:gap-8 lg:pb-18">
-          {/* Agency Summary & Contact CTA */}
+          {/* Studio Summary & Contact CTA */}
           <div className="footer-col sm:col-span-2 lg:col-span-5">
             <p className="max-w-md text-[0.98rem] leading-[1.65] text-[#A8AEA8]">
               {BRAND.footerSummary}

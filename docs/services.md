@@ -12,7 +12,7 @@
 
 To add a service, add an entry to `SERVICES` with a unique slug and complete the `Service` type. The overview, navigation dropdowns, footer service links, and related-service sections derive from that collection automatically. No new page component or route is needed.
 
-The existing homepage's approved copy and layouts stay in place. Its service links point to the new routes.
+The homepage presents Web Design & Development and Social Media & Creative Services. The former service URL redirects permanently to the services overview.
 
 ## Shared Design
 
@@ -32,7 +32,7 @@ The Next.js Metadata API sets titles, descriptions, canonical URLs, Open Graph t
 
 Unknown URLs return HTTP 404 with the branded view and a noindex directive. See [deployment.md](deployment.md) for local production and preview setup.
 
-Photography is licensed stock from Pexels. Source URLs, descriptive alt text, photographer credits, and fallback labels are centralized in the service data. Below-the-fold images are lazy-loaded.
+Photography is licensed stock from Pexels. Service image data includes descriptive alt text and fallback labels. See [image sources](image-sources.md) for credits. Below-the-fold images are lazy-loaded.
 
 ## Validation
 

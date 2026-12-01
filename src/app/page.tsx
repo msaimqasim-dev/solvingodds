@@ -3,9 +3,9 @@ import { Home } from "@/screens/Home";
 import { HERO_CONTENT } from "@/data/homepageContent";
 
 export const metadata = pageMetadata({
-    title: "SolvingOdds — Creative, Digital & Business Support Agency",
+    title: "SolvingOdds — Independent Digital Studio | Web Design & Development",
     description:
-      "SolvingOdds designs and develops custom websites, helps brands grow their social presence, and supports healthcare practices with medical billing solutions.",
+      "SolvingOdds is an independent digital studio specializing in modern website design, development, and creative social media solutions for businesses.",
     path: "/",
     image: HERO_CONTENT.media.src,
   });

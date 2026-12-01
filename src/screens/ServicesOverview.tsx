@@ -51,7 +51,7 @@ export function ServicesOverview() {
         id="service-collection"
         data-surface="light"
         className="service-light services-collection"
-        aria-label="Our three service areas"
+        aria-label="Studio services"
       >
         <div className="so-container">
           {SERVICE_LIST.map((service, index) => (

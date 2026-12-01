@@ -64,9 +64,9 @@ export const BRAND = {
   name: "SolvingOdds",
   websiteLabel: "solvingodds.com",
   websiteUrl: "https://solvingodds.com/",
-  tagline: "Creative, Digital, and Business Support Services",
+  tagline: "Independent Digital Studio",
   footerSummary:
-    "SolvingOdds brings together custom web design and development, social media services, and medical billing support with clear thinking and practical execution.",
+    "SolvingOdds is a founder-led independent digital studio specializing in web design, development, and creative social media work.",
   // Populate with verified profile URLs once official accounts are confirmed
   socialLinks: [] as SocialLink[],
 };
@@ -80,13 +80,13 @@ export const NAV_ITEMS: NavItem[] = [
 ];
 
 export const HERO_CONTENT = {
-  eyebrow: "CREATIVE & BUSINESS SOLUTIONS",
-  headlineLines: ["Turning complexity", "into opportunity."],
+  eyebrow: "INDEPENDENT DIGITAL STUDIO",
+  headlineLines: ["Design that stands out.", "Development that delivers."],
   description:
-    "We design and develop websites, help brands grow their social presence, and support healthcare practices with medical billing solutions.",
+    "We build modern websites and creative digital experiences that help businesses make a stronger impression and connect with the right customers.",
   primaryCta: {
-    label: "Explore Our Services",
-    href: "/services",
+    label: "Explore Our Work",
+    href: "#work",
   },
   secondaryCta: {
     label: "Let's Talk",
@@ -100,13 +100,8 @@ export const HERO_CONTENT = {
     },
     {
       number: "02",
-      label: "Social Media Services",
+      label: "Social Media & Creative Services",
       href: servicePath(serviceForHomeId("service-02")!.slug),
-    },
-    {
-      number: "03",
-      label: "Medical Billing Services",
-      href: servicePath(serviceForHomeId("service-03")!.slug),
     },
   ],
   media: {
@@ -120,9 +115,9 @@ export const HERO_CONTENT = {
 
 export const ABOUT_CONTENT = {
   eyebrow: "WHO WE ARE",
-  headlineLines: ["Different challenges.", "One creative mindset."],
+  headlineLines: ["Independent by nature.", "Intentional by design."],
   description:
-    "SolvingOdds brings together creative design, digital execution, and specialized business support. We focus on understanding the problem, simplifying the process, and creating solutions built around our clients' needs.",
+    "SolvingOdds is a founder-led digital studio combining thoughtful design, modern development, and creative communication. We work closely with businesses to create purposeful digital experiences without unnecessary complexity.",
   cta: {
     label: "Discover Our Approach",
     href: "#approach",
@@ -160,7 +155,7 @@ export const ABOUT_CONTENT = {
       id: "gallery-03",
       code: "FIG. 03",
       caption: "Visual content production",
-      discipline: "Social Media Services",
+      discipline: "Social Media & Creative Services",
       parallaxSpeed: -18,
       media: {
         src: "/images/home/gallery-content-production.webp",
@@ -173,15 +168,15 @@ export const ABOUT_CONTENT = {
     {
       id: "gallery-04",
       code: "FIG. 04",
-      caption: "Organized operational workflows",
-      discipline: "Medical Billing Support",
+      caption: "From design to development",
+      discipline: "Web Design & Development",
       parallaxSpeed: 26,
       media: {
-        src: "/images/home/gallery-billing-workflows.webp",
-        alt: "Laptop and insurance paperwork on a table",
+        src: "/images/services/web/offering-development.webp",
+        alt: "People pointing at code on a laptop screen",
         aspect: "16 / 10",
         credit: "Pexels",
-        fallbackLabel: "Laptop and insurance paperwork on a table",
+        fallbackLabel: "People pointing at code on a laptop screen",
       },
     },
   ] as GalleryItem[],
@@ -189,9 +184,9 @@ export const ABOUT_CONTENT = {
 
 export const SERVICES_CONTENT = {
   eyebrow: "WHAT WE DO",
-  headlineLines: ["Solutions for", "what's next."],
+  headlineLines: ["Two disciplines.", "One clear direction."],
   description:
-    "From digital experiences to social media and healthcare revenue cycle support, we bring focused expertise to the challenges businesses face.",
+    "We bring design, development, and creative communication together around what your business needs.",
   cta: {
     label: "Explore Services",
     href: "/services",
@@ -204,12 +199,12 @@ export const SERVICES_CONTENT = {
       title: "Web Design & Development",
       shortLabel: "Digital Experiences",
       description:
-        "Custom website design and development focused on usability, visual quality, responsive performance, and meaningful digital experiences.",
+        "Modern, responsive websites designed around your business goals, combining distinctive visuals, intuitive experiences, and dependable functionality.",
       capabilities: [
-        "Website Design",
-        "Web Development",
-        "Responsive Experiences",
-        "E-commerce Development",
+        "UI/UX Design",
+        "Website Design & Redesign",
+        "Frontend & Custom Web Development",
+        "Responsive Website Development",
       ],
       media: {
         src: "/images/home/service-web-development.webp",
@@ -223,15 +218,15 @@ export const SERVICES_CONTENT = {
       id: "service-02",
       href: servicePath(serviceForHomeId("service-02")!.slug),
       number: "02",
-      title: "Social Media Services",
+      title: "Social Media & Creative Services",
       shortLabel: "Brand Communication",
       description:
-        "Creative content, social media management, and consistent brand communication that help businesses build a stronger online presence.",
+        "Purposeful visual content and consistent brand communication designed to strengthen your digital presence.",
       capabilities: [
         "Social Media Management",
-        "Content Creation",
+        "Social Media Design",
         "Graphic Design",
-        "Social Media Strategy",
+        "Content Creation & Strategy",
       ],
       media: {
         src: "/images/home/service-social-media.webp",
@@ -239,28 +234,6 @@ export const SERVICES_CONTENT = {
         aspect: "16 / 10",
         credit: "Pexels",
         fallbackLabel: "Team collaborating around printed charts",
-      },
-    },
-    {
-      id: "service-03",
-      href: servicePath(serviceForHomeId("service-03")!.slug),
-      number: "03",
-      title: "Medical Billing Services",
-      shortLabel: "Revenue Cycle Support",
-      description:
-        "Billing and revenue cycle support designed to help healthcare practices manage claims, enrollment, and outstanding accounts.",
-      capabilities: [
-        "Provider Credentialing & Enrollment with Government and Commercial Insurances",
-        "Medical Billing",
-        "Claim Creation & Production",
-        "Accounts Receivable (A/R) Follow-Up",
-      ],
-      media: {
-        src: "/images/home/service-medical-billing.webp",
-        alt: "Insurance paperwork beside a laptop",
-        aspect: "16 / 10",
-        credit: "Pexels",
-        fallbackLabel: "Insurance paperwork beside a laptop",
       },
     },
   ] as ServiceItem[],
@@ -290,8 +263,8 @@ export const APPROACH_CONTENT = {
       number: "03",
       title: "Create & Execute",
       description:
-        "We turn the plan into carefully developed creative, digital, or operational solutions.",
-      detail: "Design, build & operations",
+        "We design, build, and share work at agreed milestones so you can guide the details as they take shape.",
+      detail: "Design, build & create",
     },
     {
       number: "04",
@@ -321,9 +294,9 @@ export const WHY_CONTENT = {
     },
     {
       number: "03",
-      title: "Different Skills. One Direction.",
+      title: "Work Directly With the Founder",
       description:
-        "Our services bring together digital creativity, social media execution, and healthcare billing support.",
+        "You work directly with the studio founder from the first conversation through review and handover.",
     },
   ] as PrincipleItem[],
   media: {
@@ -341,47 +314,47 @@ export const FAQ_CONTENT = {
   items: [
     {
       id: "faq-01",
-      question: "What services does SolvingOdds provide?",
+      question: "Can you redesign my existing website?",
       answer:
-        "SolvingOdds works across three dedicated areas: Web Design & Development, Social Media Services, and Medical Billing Services. Together, these pillars combine digital design and technical execution with brand communication and healthcare revenue cycle support.",
+        "Yes. We review your existing site, discuss what needs to improve, and decide together what content, structure, or features are worth keeping.",
     },
     {
       id: "faq-02",
-      question: "Can I hire SolvingOdds for just one service?",
+      question: "How long does a project take?",
       answer:
-        "Yes. You can work with us on a single service—such as a website build, social media support, or a specific medical billing need—or combine services when your business benefits from a connected approach.",
+        "Timing depends on the scope, content readiness, and feedback. We agree on milestones and review points before work begins.",
     },
     {
       id: "faq-03",
-      question: "Do you build custom and responsive websites?",
+      question: "How will we work together?",
       answer:
-        "Yes. We provide custom website design, web development, and e-commerce development tailored to your goals, with responsive layouts built to work smoothly across desktop, tablet, and mobile screens.",
+        "You work directly with the studio founder. We agree on priorities together and share work at clear points so your feedback can shape the result.",
     },
     {
       id: "faq-04",
-      question: "What social media services do you offer?",
+      question: "How do revisions work?",
       answer:
-        "Our social media services cover social media strategy, content creation, graphic design, and ongoing social media management to help brands communicate consistently and strengthen their online presence.",
+        "We agree on review rounds and what they cover before work begins. If feedback changes the scope, we discuss what that means for the project before proceeding.",
     },
     {
       id: "faq-05",
-      question: "Which medical billing services do you provide?",
+      question: "Can you help after the website launches?",
       answer:
-        "We support healthcare practices with provider credentialing and enrollment with government and commercial insurances, medical billing, claim creation and production, and accounts receivable (A/R) follow-up.",
+        "Yes. Tell us what ongoing updates or support you need and we can agree on a plan that fits your site.",
     },
     {
       id: "faq-06",
-      question: "How do we start a project?",
+      question: "Can I hire SolvingOdds for one service?",
       answer:
-        "Start a conversation and let us know what you are working on and which service you need. We begin by understanding your business and goals, then outline a clear plan and practical next steps before moving into execution.",
+        "Yes. You can work with us on website design and development or social media and creative services, or combine the two around a shared goal.",
     },
   ] as FaqItem[],
 };
 
 export const FINAL_CTA_CONTENT = {
   eyebrow: "HAVE A PROJECT IN MIND?",
-  headlineLines: ["Let's solve", "what's next."],
+  headlineLines: ["Let's build something", "meaningful."],
   description:
-    "Whether you're building a website, strengthening your online presence, or looking for medical billing support, we'd love to hear what you're working on.",
+    "Have a website that needs a fresh perspective or a brand that deserves a stronger digital presence? Let's talk.",
   ctaLabel: "Start a Conversation",
 };

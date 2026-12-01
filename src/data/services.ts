@@ -39,12 +39,11 @@ export type Service = {
   faqs: { question: string; answer: string }[];
   cta: { headline: string[]; description: string; label: string };
   seo: { title: string; description: string };
-  inquiryNote?: string;
 };
 
-function photo(file: string, alt: string, directory = "services"): MediaAsset {
+function photo(file: string, alt: string): MediaAsset {
   return {
-    src: `/images/${directory}/${file}.webp`,
+    src: `/images/services/${file}.webp`,
     alt,
     credit: "Pexels",
     fallbackLabel: alt,
@@ -74,7 +73,7 @@ export const SERVICES: Record<string, Service> = {
         "Thoughtfully designed and developed websites that combine clear user experiences, responsive layouts, and modern functionality.",
       label: "Explore Web Services",
       capabilities: [
-        "Website Design",
+        "Website Design & Redesign",
         "Website Development",
         "Responsive Web Experiences",
         "UI/UX Design",
@@ -90,9 +89,9 @@ export const SERVICES: Record<string, Service> = {
     },
     offerings: [
       {
-        title: "Website Design",
+        title: "Website Design & Redesign",
         description:
-          "Custom website design built around your brand identity, content, and business goals. We develop layouts, typography, and visual direction that help visitors understand your business and find their next step.",
+          "New websites and redesigns built around your brand identity, content, and business goals. We develop layouts, typography, and visual direction that help visitors understand your business and find their next step.",
         image: photo("web/offering-website-design", "Design workspace with color swatches"),
       },
       {
@@ -158,7 +157,7 @@ export const SERVICES: Record<string, Service> = {
       {
         question: "What types of websites can SolvingOdds build?",
         answer:
-          "We design and develop business websites, service-led websites, and e-commerce experiences. We discuss your content, functionality, and audience before defining the right scope.",
+          "We design and develop business and service-led websites. We discuss your content, functionality, and audience before defining the right scope.",
       },
       {
         question: "Can you redesign an existing website?",
@@ -190,17 +189,17 @@ export const SERVICES: Record<string, Service> = {
     seo: {
       title: "Web Design & Development | SolvingOdds",
       description:
-        "Custom website design, modern web development, responsive web experiences, and UI/UX design built around your business by SolvingOdds.",
+        "Website design and redesign, modern web development, responsive web experiences, and UI/UX design built around your business by SolvingOdds.",
     },
   },
   "social-media-services": {
     id: "service-02",
     number: "02",
     slug: "social-media-services",
-    title: "Social Media Services",
-    shortTitle: "Social Media Services",
+    title: "Social Media & Creative Services",
+    shortTitle: "Social Media & Creative Services",
     discipline: "BRAND COMMUNICATION",
-    eyebrow: "SOCIAL MEDIA SERVICES",
+    eyebrow: "SOCIAL MEDIA & CREATIVE SERVICES",
     heroHeadline: "Make your brand part of the conversation.",
     heroLines: ["Make your brand", "part of the", "conversation."],
     heroDescription:
@@ -212,12 +211,12 @@ export const SERVICES: Record<string, Service> = {
       headline: "A stronger presence starts with a clear strategy.",
       description:
         "Social media management, creative content, and visual communication that help businesses maintain a consistent and engaging presence.",
-      label: "Explore Social Media Services",
+      label: "Explore Social Media & Creative Services",
       capabilities: [
         "Social Media Management",
-        "Social Content Creation",
+        "Content Creation & Strategy",
         "Graphic Design",
-        "Social Media Strategy",
+        "Social Media Design",
       ],
     },
     introduction: {
@@ -236,7 +235,7 @@ export const SERVICES: Record<string, Service> = {
         image: photo("social/offering-management", "Person working with a content planner"),
       },
       {
-        title: "Content Creation",
+        title: "Content Creation & Strategy",
         description:
           "Social media content designed to communicate your message and support a consistent brand presence. We shape content ideas, copy, and visual direction around your audience and agreed content themes.",
         image: photo("social/offering-content", "Camera operator working on set"),
@@ -248,9 +247,9 @@ export const SERVICES: Record<string, Service> = {
         image: photo("social/offering-graphic-design", "Designer working at a computer"),
       },
       {
-        title: "Social Media Strategy",
+        title: "Social Media Design",
         description:
-          "Planning content themes, communication direction, and posting approaches around business objectives. A clear plan helps connect everyday content decisions to the bigger picture.",
+          "We design recognizable post layouts and visual templates that fit your brand and the platforms you use.",
         image: photo("social/offering-strategy", "Team discussing printed charts"),
       },
     ],
@@ -296,7 +295,7 @@ export const SERVICES: Record<string, Service> = {
     ],
     faqs: [
       {
-        question: "What social media services do you provide?",
+        question: "What social media and creative services do you provide?",
         answer:
           "Our services include social media management, content creation, graphic design, and social media strategy. We can combine these around the needs of your business.",
       },
@@ -328,190 +327,12 @@ export const SERVICES: Record<string, Service> = {
       label: "Discuss Your Social Presence",
     },
     seo: {
-      title: "Social Media Services | SolvingOdds",
+      title: "Social Media & Creative Services | SolvingOdds",
       description:
         "Social media management, content creation, branded graphic design, and social media strategy for a consistent business presence with SolvingOdds.",
     },
   },
-  "medical-billing": {
-    id: "service-03",
-    number: "03",
-    slug: "medical-billing",
-    title: "Medical Billing Services",
-    shortTitle: "Medical Billing Services",
-    discipline: "REVENUE CYCLE SUPPORT",
-    eyebrow: "MEDICAL BILLING & REVENUE CYCLE SUPPORT",
-    heroHeadline: "Simplifying the business side of healthcare.",
-    heroLines: ["Simplifying the", "business side", "of healthcare."],
-    heroDescription:
-      "SolvingOdds provides medical billing support, provider credentialing and enrollment, claim production, and accounts receivable follow-up for healthcare practices.",
-    heroImage: photo("billing/hero-paperwork", "Insurance paperwork beside hands typing on a laptop"),
-    heroPosition: "65% center",
-    overview: {
-      image: photo("overview-billing-review", "Person examining documents"),
-      headline: "Focused support for the business side of healthcare.",
-      description:
-        "Medical billing and revenue cycle support covering provider enrollment, claims, and accounts receivable processes.",
-      label: "Explore Medical Billing Services",
-      capabilities: [
-        "Provider Credentialing & Enrollment",
-        "Medical Billing",
-        "Claim Creation & Production",
-        "Accounts Receivable Follow-Up",
-      ],
-    },
-    introduction: {
-      headline: ["Behind the practice.", "Alongside your team."],
-      description:
-        "The administrative side of healthcare involves connected processes, detailed information, and ongoing follow-up. We provide focused support across those workflows so responsibilities and next steps stay clear.",
-      approach:
-        "We begin by understanding your practice's existing processes and the areas where support is needed. We then agree on the scope, working arrangements, and review points for credentialing, enrollment, billing, claims, or accounts receivable.",
-      image: photo("billing/introduction-clinic", "Healthcare professionals in a clinic"),
-    },
-    offerings: [
-      {
-        title: "Medical Billing",
-        description:
-          "We handle medical billing processes, including claim preparation, submission, and payment tracking. Our support helps healthcare practices maintain organized billing workflows and follow up on outstanding reimbursements.",
-        image: photo("billing/offering-billing", "Person working with documents and a calculator"),
-      },
-      {
-        title: "Medical Billing Audit",
-        description:
-          "We review billing procedures, submitted claims, and payment records to identify potential errors and discrepancies. Our auditing support helps practices recognize improvement opportunities and maintain more accurate billing processes.",
-        image: photo("billing/offering-audit", "Person filling in paperwork"),
-      },
-      {
-        title: "Prior Authorization",
-        description:
-          "We assist with insurance prior authorization requests, required documentation, and payer follow-ups. Our team helps practices coordinate authorization processes and track pending requests.",
-        image: photo("billing/offering-prior-authorization", "Healthcare professionals reviewing paperwork in a clinic"),
-      },
-      {
-        title: "Revenue Cycle Management (RCM)",
-        description:
-          "We provide revenue cycle support covering patient eligibility verification, claims processing, payment tracking, and follow-up. Our services help healthcare practices coordinate administrative billing activities throughout the revenue cycle.",
-        image: photo("billing/offering-revenue-cycle", "Bar chart and statistics on a laptop screen"),
-      },
-      {
-        title: "Accounts Receivable (A/R) Follow-Up",
-        description:
-          "We monitor outstanding claims and unpaid insurance balances to identify items requiring attention. Our team follows up with payers and tracks unresolved payments to support organized accounts receivable management.",
-        image: photo("billing/offering-receivables", "Calculator and financial report on a desk"),
-      },
-      {
-        title: "Virtual Assistant Services",
-        description:
-          "We provide remote administrative assistance for healthcare practices, including appointment coordination, routine communications, and documentation support. Our virtual assistants help manage daily administrative responsibilities within agreed workflows.",
-        image: photo("billing/offering-virtual-assistant", "Call center agent working on a laptop"),
-      },
-      {
-        title: "Insurance Verification",
-        description:
-          "We assist with verifying patient insurance eligibility, coverage details, and benefit information. Our support helps practices identify coverage-related questions before services are provided.",
-        image: photo("expertise-billing-documents", "Person holding paperwork", "about"),
-      },
-      {
-        title: "Credentialing & Contracting",
-        description:
-          "We assist healthcare providers with credentialing, insurance enrollment, payer contracting documentation, and application follow-ups. Our support helps practices manage administrative requirements for participating in insurance networks.",
-        image: photo("billing/offering-credentialing", "Healthcare professionals reviewing a clipboard"),
-      },
-      {
-        title: "Denial Management",
-        description:
-          "We review denied claims, identify reported denial reasons, and assist with corrections, resubmissions, and appropriate appeals. Our support helps practices track denials and manage unresolved claims.",
-        image: photo("billing/offering-denials", "Person examining a document"),
-      },
-      {
-        title: "Front Desk Support",
-        description:
-          "We provide remote front-desk assistance with appointment scheduling, patient registration coordination, and routine administrative communication. Our support helps healthcare practices organize daily front-office activities.",
-        image: photo("billing/offering-front-desk", "Two people reviewing a calendar at a desk"),
-      },
-    ],
-    process: [
-      {
-        title: "Initial Review",
-        description:
-          "Understand your practice's current workflows, administrative requirements, and areas needing support.",
-      },
-      {
-        title: "Workflow Planning",
-        description:
-          "Agree on scope, responsibilities, communication, and the information needed for the work.",
-      },
-      {
-        title: "Billing Operations",
-        description:
-          "Carry out agreed credentialing, enrollment, billing, or claim production activities.",
-      },
-      {
-        title: "Follow-Up & Review",
-        description:
-          "Review outstanding items, coordinate follow-up, and keep your practice informed of next steps.",
-      },
-    ],
-    benefitsHeadline: ["More organized processes.", "Clearer next steps."],
-    benefits: [
-      {
-        title: "Connected administrative support",
-        description:
-          "Credentialing, enrollment, billing, and follow-up can be coordinated around a clear understanding of your practice's needs.",
-      },
-      {
-        title: "Visibility into outstanding items",
-        description:
-          "Structured review and follow-up help keep unresolved claims and balances part of an active administrative workflow.",
-      },
-      {
-        title: "Defined responsibilities",
-        description:
-          "An agreed scope and straightforward communication help your team understand what is being supported and where input is needed.",
-      },
-    ],
-    faqs: [
-      {
-        question: "What medical billing services does SolvingOdds provide?",
-        answer:
-          "We provide provider credentialing and enrollment support, medical billing services, claim creation and production, and accounts receivable (A/R) follow-up for healthcare practices.",
-      },
-      {
-        question:
-          "Do you assist with government and commercial insurance enrollment?",
-        answer:
-          "Yes. Our provider credentialing and enrollment support includes processes involving government and commercial insurance payers. Specific requirements and responsibilities are discussed before work begins.",
-      },
-      {
-        question: "Can you support claim creation and production?",
-        answer:
-          "Yes. We support the preparation and production of medical claims using the information required for the applicable billing process and the workflows agreed with your practice.",
-      },
-      {
-        question: "Do you provide accounts receivable follow-up?",
-        answer:
-          "Yes. We provide review and follow-up support for outstanding claims and unpaid balances within the agreed scope. Reimbursement decisions remain with the relevant payer; outcomes are not guaranteed.",
-      },
-      {
-        question: "How can a healthcare practice request a consultation?",
-        answer:
-          "Visit our Contact page and select Medical Billing Services to share general information about your practice and the support you need. Please do not include patient information, medical records, or sensitive medical details in your message.",
-      },
-    ],
-    cta: {
-      headline: ["Let's talk about", "your billing needs."],
-      description:
-        "Tell us about your practice and the administrative support you are looking for. We can start with a general conversation about your workflows and priorities.",
-      label: "Discuss Your Billing Needs",
-    },
-    seo: {
-      title: "Medical Billing & Revenue Cycle Support | SolvingOdds",
-      description:
-        "Medical billing support, provider credentialing and insurance enrollment, claim creation and production, and accounts receivable follow-up for healthcare practices.",
-    },
-    inquiryNote:
-      "For practice inquiries only. Please do not share patient information, medical records, or claim details through this website.",
-  },
+
 };
 
 export const SERVICE_LIST = Object.values(SERVICES);
@@ -524,10 +345,10 @@ export const SERVICES_OVERVIEW = {
   heroHeadline: "Different challenges. One place for solutions.",
   heroLines: ["Different challenges.", "One place for", "solutions."],
   description:
-    "From designing digital experiences and managing social media to supporting healthcare revenue operations, SolvingOdds brings together specialized services designed around your business needs.",
+    "We design and develop modern websites and create purposeful social content for businesses that want a clearer digital presence.",
   image: photo("overview-team", "Team reviewing data on a laptop"),
   introduction:
-    "A website that feels right. A social presence with direction. An administrative workflow that is easier to follow. Our three service areas respond to different challenges with the same clear, considered approach.",
+    "A website that feels right. A social presence with direction. Work with us on either discipline or bring both together around one clear goal.",
   process: [
     {
       title: "Discover",
@@ -542,7 +363,7 @@ export const SERVICES_OVERVIEW = {
     {
       title: "Execute",
       description:
-        "Bring the plan to life through thoughtful creative, digital, or operational work.",
+        "Bring the plan to life through thoughtful design, development, and creative work.",
     },
     {
       title: "Refine",
@@ -557,8 +378,8 @@ export const SERVICES_OVERVIEW = {
     label: "Start a Conversation",
   },
   seo: {
-    title: "Our Services | Web, Social Media & Medical Billing | SolvingOdds",
+    title: "Web Design & Creative Services | SolvingOdds",
     description:
-      "Explore SolvingOdds services: web design and development, social media management and content, and medical billing and revenue cycle support.",
+      "Explore website design, redesign, development, and social media and creative services from SolvingOdds.",
   },
 };

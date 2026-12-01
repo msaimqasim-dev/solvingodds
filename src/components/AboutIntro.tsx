@@ -153,7 +153,7 @@ export function AboutIntro() {
         <div className="about-copy-wrap mt-8 grid gap-8 lg:mt-14 lg:grid-cols-2 lg:items-end">
           <div className="hidden lg:block">
             <p className="about-copy font-mono text-[0.7rem] uppercase tracking-[0.15em] text-[#525852]">
-              DESIGN · DIGITAL · OPERATIONS
+              DESIGN · DEVELOPMENT · CREATIVE
             </p>
           </div>
           <div>

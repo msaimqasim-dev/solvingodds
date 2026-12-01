@@ -6,14 +6,12 @@ type ServiceCTAProps = {
   content: { headline: string[]; description: string; label: string };
   ctaHref?: string;
   eyebrow?: string;
-  note?: string;
 };
 
 export function ServiceCTA({
   content,
   ctaHref = "/contact",
   eyebrow = "LET'S MAKE A START",
-  note,
 }: ServiceCTAProps) {
   return (
     <section
@@ -34,7 +32,6 @@ export function ServiceCTA({
         <div className="service-cta-bottom">
           <div data-reveal>
             <p>{content.description}</p>
-            {note && <p className="service-inquiry-note">{note}</p>}
           </div>
           <div data-reveal>
             <KineticButton

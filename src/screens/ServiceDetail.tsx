@@ -37,7 +37,6 @@ export function ServiceDetail({ service }: { service: Service }) {
       <ServiceCTA
         content={service.cta}
         ctaHref={contactPath(service.slug)}
-        note={service.inquiryNote}
       />
     </EditorialMotion>
   );
