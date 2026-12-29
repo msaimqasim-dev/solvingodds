@@ -24,7 +24,7 @@ export function ServiceOfferings({ service }: { service: Service }) {
         </div>
         <EditorialHeading
           id="offerings-heading"
-          lines={["The right details.", "Working together."]}
+          lines={["What’s", "included."]}
           className="mt-10 max-w-4xl"
         />
         <div className="service-offerings-layout">
@@ -43,7 +43,7 @@ export function ServiceOfferings({ service }: { service: Service }) {
           </figure>
           <div>
             <p className="service-preview-hint">
-              Select a capability to explore the focus.
+              Select a service to preview the work.
             </p>
             <ol>
               {service.offerings.map((offering, index) => (

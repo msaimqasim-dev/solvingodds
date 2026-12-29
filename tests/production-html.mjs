@@ -2,12 +2,12 @@ import assert from "node:assert/strict";
 const origin = process.env.QA_BASE_URL || "http://localhost:3000";
 const canonicalOrigin = "https://solvingodds.com";
 const pages = {
-  "/": ["Design that stands out. Development that delivers.", "MAVRYO", "Meridian Estate", "LittleCare", "Independent Digital Studio"],
-  "/services": ["Different challenges. One place for solutions.", "The right expertise", "Social Media &amp; Creative Services"],
-  "/services/web-design-development": ["Web experiences that work beautifully.", "The right details.", "What We Offer"],
-  "/services/social-media-services": ["Make your brand part of the conversation.", "The right details.", "What We Offer"],
-  "/about": ["Different perspectives. One purpose.", "SolvingOdds", "founder-led independent digital studio"],
-  "/contact": ["Good things start with a conversation.", "Tell us about your project.", "Can I inquire about more than one service?", "Choose Multiple Services in the form dropdown"],
+  "/":["Your Partner in Design, Development &amp; Growth.", "Selected", "Discuss a Partnership", "Book a Discovery Call"],
+  "/services":["Websites, graphics &amp; social media.", "Choose your", "Graphic Design &amp; Social Media"],
+  "/services/web-design-development":["Websites for local businesses.", "included.", "Backend Development"],
+  "/services/social-media-services":["Graphics and social media content.", "included.", "Social Media Management"],
+  "/about":["A Small Studio. Founder-Led.", "SolvingOdds", "independent digital studio"],
+  "/contact":["Contact SolvingOdds.", "Tell us about your project.", "Choose Multiple Services"],
   "/privacy-policy": ["Privacy Policy", "Web3Forms", "saim@solvingodds.com"],
 };
 

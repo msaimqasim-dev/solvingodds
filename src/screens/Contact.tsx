@@ -28,6 +28,7 @@ import { useEditorialMotion } from "../hooks/useEditorialMotion";
 import { EditorialHeading } from "../components/services/EditorialHeading";
 import { EditorialTag } from "../components/ui/EditorialTag";
 import { FaqAccordion } from "../components/ui/FaqAccordion";
+import { BOOKING_URL } from "../data/homepageContent";
 import { SiteLink } from "../components/ui/SiteLink";
 
 const FIELD_ORDER: ContactFieldName[] = [
@@ -298,7 +299,10 @@ export function Contact({ queryService }: { queryService: ContactServiceValue | 
 
             <div className="lg:col-span-5">
               <p className="contact-hero-copy type-lead max-w-lg leading-[1.62] text-white/80">
-                {hero.description}
+                {hero.description}{" "}
+                <SiteLink href={BOOKING_URL} className="underline underline-offset-4">
+                  Book a discovery call
+                </SiteLink>
               </p>
             </div>
           </div>
@@ -577,7 +581,7 @@ export function Contact({ queryService }: { queryService: ContactServiceValue | 
                         type="text"
                         autoComplete="organization"
                         disabled={submitting}
-                        placeholder="Business or practice name"
+                        placeholder="Business or agency name"
                         value={values.company}
                         onChange={(e) => handleFieldChange("company", e)}
                         onBlur={() => handleFieldBlur("company")}
@@ -670,7 +674,7 @@ export function Contact({ queryService }: { queryService: ContactServiceValue | 
                       rows={6}
                       required
                       disabled={submitting}
-                      placeholder="Tell us what you are working on, your goals, and how we can help."
+                      placeholder="What do you need help with?"
                       value={values.message}
                       onChange={(e) => handleFieldChange("message", e)}
                       onBlur={() => handleFieldBlur("message")}

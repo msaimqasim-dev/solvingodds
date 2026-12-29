@@ -27,7 +27,9 @@ const sections = [
         <a className="underline underline-offset-2" href="https://web3forms.com/privacy">Web3Forms</a> processes contact form submissions and forwards them to our inquiry inbox.{" "}
         <a className="underline underline-offset-2" href="https://support.titan.email/hc/en-us/articles/360038535773-Titan-Privacy-Policy">Titan</a> provides our business email.{" "}
         <a className="underline underline-offset-2" href="https://vercel.com/legal/privacy-policy">Vercel</a> hosts the site and processes requests needed to serve it. Your browser also makes requests to{" "}
-        <a className="underline underline-offset-2" href="https://developers.google.com/fonts/faq/privacy">Google Fonts</a> to load typefaces. Hosting and font requests can include technical information such as your IP address and browser details.
+        <a className="underline underline-offset-2" href="https://developers.google.com/fonts/faq/privacy">Google Fonts</a> to load typefaces. Hosting and font requests can include technical information such as your IP address and browser details.{" "}
+        If you choose to book a discovery call, Calendly opens in a new tab and processes the details you enter to schedule the meeting. See{" "}
+        <a className="underline underline-offset-2" href="https://calendly.com/legal/privacy-notice" target="_blank" rel="noopener noreferrer">Calendly’s Privacy Notice</a>.
       </>
     ),
   },

@@ -22,10 +22,10 @@ export function ServiceFAQ({ service }: { service: Service }) {
           <div>
             <EditorialHeading
               id="service-faq-heading"
-              lines={["Service questions.", "Clear answers."]}
+              lines={["Frequently asked", "questions."]}
             />
             <p className="service-prose mt-6 max-w-sm">
-              A few useful things to know about working with us on{" "}
+              Planning a project? Read about{" "}
               {service.title.toLowerCase()}.
             </p>
             <SiteLink

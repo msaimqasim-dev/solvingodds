@@ -14,7 +14,7 @@ const FOOTER_NAV = [
   { label: "Home", href: "/" },
   { label: "Services", href: "/services" },
   { label: "Our Work", href: "/#work" },
-  { label: "About Us", href: "/about" },
+  { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },
   { label: "Privacy Policy", href: "/privacy-policy" },
 ];
@@ -91,7 +91,7 @@ export function Footer({ pathname }: { pathname: string }) {
                 href={contactCtaHref}
                 className="group inline-flex h-11 items-center gap-2.5 rounded-[2px] border border-[#B7F536] bg-[#B7F536] px-5 text-[0.83rem] font-semibold text-[#151817] transition-colors hover:bg-[#c5f85a]"
               >
-                <span>Start a Conversation</span>
+                <span>Let's Talk</span>
                 <svg
                   viewBox="0 0 14 14"
                   fill="none"

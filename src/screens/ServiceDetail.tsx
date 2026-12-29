@@ -25,7 +25,7 @@ export function ServiceDetail({ service }: { service: Service }) {
         image={service.heroImage}
         position={service.heroPosition}
         breadcrumb={service.shortTitle}
-        ctaLabel="Start a Conversation"
+        ctaLabel="Send an Inquiry"
         ctaHref={contactPath(service.slug)}
       />
       <ServiceIntroduction service={service} />

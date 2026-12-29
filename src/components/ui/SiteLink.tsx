@@ -1,6 +1,7 @@
 "use client";
 
 import { forwardRef, type AnchorHTMLAttributes } from "react";
+import { BOOKING_URL } from "../../data/homepageContent";
 import Link from "next/link";
 import { scrollToAnchor, scrollToPageTop } from "../../utils/smoothScroll";
 
@@ -11,7 +12,14 @@ export const SiteLink = forwardRef<HTMLAnchorElement, SiteLinkProps>(
   function SiteLink({ href, onClick, children, ...props }, ref) {
     if (href.startsWith("//") || (!href.startsWith("/") && !href.startsWith("#"))) {
       return (
-        <a ref={ref} href={href} onClick={onClick} {...props}>
+        <a
+          ref={ref}
+          href={href}
+          onClick={onClick}
+          {...props}
+          target={href === BOOKING_URL ? "_blank" : props.target}
+          rel={href === BOOKING_URL ? "noopener noreferrer" : props.rel}
+        >
           {children}
         </a>
       );

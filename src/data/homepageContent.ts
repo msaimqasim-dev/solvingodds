@@ -60,13 +60,15 @@ export interface SocialLink {
   url: string;
 }
 
+export const BOOKING_URL = "https://calendly.com/solvingodds/discovery-call";
+
 export const BRAND = {
   name: "SolvingOdds",
   websiteLabel: "solvingodds.com",
   websiteUrl: "https://solvingodds.com/",
   tagline: "Independent Digital Studio",
   footerSummary:
-    "SolvingOdds is a founder-led independent digital studio specializing in web design, development, and creative social media work.",
+    "SolvingOdds is a founder-led independent digital studio offering web design, custom development, graphic design and social media services for local businesses and white-label support for agencies.",
   // Populate with verified profile URLs once official accounts are confirmed
   socialLinks: [] as SocialLink[],
 };
@@ -75,22 +77,22 @@ export const NAV_ITEMS: NavItem[] = [
   { label: "Home", href: "/", index: "01" },
   { label: "Services", href: "/services", index: "02" },
   { label: "Our Work", href: "/#work", index: "03" },
-  { label: "About Us", href: "/about", index: "04" },
+  { label: "About", href: "/about", index: "04" },
   { label: "Contact", href: "/contact", index: "05" },
 ];
 
 export const HERO_CONTENT = {
   eyebrow: "INDEPENDENT DIGITAL STUDIO",
-  headlineLines: ["Design that stands out.", "Development that delivers."],
+  headlineLines: ["Your Partner in Design,", "Development & Growth."],
   description:
-    "We build modern websites and creative digital experiences that help businesses make a stronger impression and connect with the right customers.",
+    "We help local businesses build a stronger online presence through custom websites and creative design, while supporting agencies with reliable white-label services.",
   primaryCta: {
-    label: "Explore Our Work",
-    href: "#work",
+    label: "Book a 15-Min Discovery Call",
+    href: BOOKING_URL,
   },
   secondaryCta: {
-    label: "Let's Talk",
-    href: "/contact",
+    label: "View Our Work",
+    href: "#work",
   },
   serviceLabels: [
     {
@@ -100,7 +102,7 @@ export const HERO_CONTENT = {
     },
     {
       number: "02",
-      label: "Social Media & Creative Services",
+      label: "Graphic Design & Social Media",
       href: servicePath(serviceForHomeId("service-02")!.slug),
     },
   ],
@@ -115,11 +117,11 @@ export const HERO_CONTENT = {
 
 export const ABOUT_CONTENT = {
   eyebrow: "WHO WE ARE",
-  headlineLines: ["Independent by nature.", "Intentional by design."],
+  headlineLines: ["A Small Studio.", "A Personal Approach."],
   description:
-    "SolvingOdds is a founder-led digital studio combining thoughtful design, modern development, and creative communication. We work closely with businesses to create purposeful digital experiences without unnecessary complexity.",
+    "You work directly with our founder. We bring design and development together around your business or your agency’s brief.",
   cta: {
-    label: "Discover Our Approach",
+    label: "See How We Work",
     href: "#approach",
   },
   gallery: [
@@ -155,7 +157,7 @@ export const ABOUT_CONTENT = {
       id: "gallery-03",
       code: "FIG. 03",
       caption: "Visual content production",
-      discipline: "Social Media & Creative Services",
+      discipline: "Graphic Design & Social Media",
       parallaxSpeed: -18,
       media: {
         src: "/images/home/gallery-content-production.webp",
@@ -182,11 +184,26 @@ export const ABOUT_CONTENT = {
   ] as GalleryItem[],
 };
 
-export const SERVICES_CONTENT = {
-  eyebrow: "WHAT WE DO",
-  headlineLines: ["Two disciplines.", "One clear direction."],
+export const AGENCY_CONTENT = {
+  eyebrow: "FOR AGENCIES",
+  heading: "Your Extended Design & Development Team.",
   description:
-    "We bring design, development, and creative communication together around what your business needs.",
+    "Need extra support for client projects? We partner with agencies to deliver reliable design and custom development under their brand, without the commitment of hiring in-house.",
+  capabilities: [
+    "White-label website design and development",
+    "UI/UX design",
+    "Graphic design and social media creatives",
+    "Flexible, project-based support",
+    "Confidential collaboration",
+  ],
+  ctaLabel: "Discuss a Partnership",
+};
+
+export const SERVICES_CONTENT = {
+  eyebrow: "STUDIO SERVICES",
+  headlineLines: ["What We", "Do."],
+  description:
+    "Choose one service or combine a new website with graphics and social content.",
   cta: {
     label: "Explore Services",
     href: "/services",
@@ -197,15 +214,10 @@ export const SERVICES_CONTENT = {
       href: servicePath(serviceForHomeId("service-01")!.slug),
       number: "01",
       title: "Web Design & Development",
-      shortLabel: "Digital Experiences",
+      shortLabel: "Websites",
       description:
-        "Modern, responsive websites designed around your business goals, combining distinctive visuals, intuitive experiences, and dependable functionality.",
-      capabilities: [
-        "UI/UX Design",
-        "Website Design & Redesign",
-        "Frontend & Custom Web Development",
-        "Responsive Website Development",
-      ],
+        "We build websites that make it easy to find your services and get in touch.",
+      capabilities: serviceForHomeId("service-01")!.overview.capabilities,
       media: {
         src: "/images/home/service-web-development.webp",
         alt: "Developer working on code in an office",
@@ -218,16 +230,11 @@ export const SERVICES_CONTENT = {
       id: "service-02",
       href: servicePath(serviceForHomeId("service-02")!.slug),
       number: "02",
-      title: "Social Media & Creative Services",
-      shortLabel: "Brand Communication",
+      title: "Graphic Design & Social Media",
+      shortLabel: "Graphics & Content",
       description:
-        "Purposeful visual content and consistent brand communication designed to strengthen your digital presence.",
-      capabilities: [
-        "Social Media Management",
-        "Social Media Design",
-        "Graphic Design",
-        "Content Creation & Strategy",
-      ],
+        "We design branded graphics and plan posts for your social channels.",
+      capabilities: serviceForHomeId("service-02")!.overview.capabilities,
       media: {
         src: "/images/home/service-social-media.webp",
         alt: "Team collaborating around printed charts",
@@ -242,35 +249,35 @@ export const SERVICES_CONTENT = {
 
 
 export const APPROACH_CONTENT = {
-  eyebrow: "HOW WE WORK",
-  headlineLines: ["Clear thinking.", "Thoughtful execution."],
+  eyebrow: "OUR PROCESS",
+  headlineLines: ["How We", "Work."],
   stages: [
     {
       number: "01",
       title: "Discover",
       description:
-        "We start by understanding the business, its challenges, and what needs to be achieved.",
+        "Tell us who you serve and what you need.",
       detail: "Goals, context & requirements",
     },
     {
       number: "02",
       title: "Plan",
       description:
-        "We define a clear direction, priorities, and practical next steps.",
+        "We agree on deliverables, deadlines and costs.",
       detail: "Scope, roadmap & structure",
     },
     {
       number: "03",
-      title: "Create & Execute",
+      title: "Design & Build",
       description:
-        "We design, build, and share work at agreed milestones so you can guide the details as they take shape.",
+        "You review drafts and working pages as we go.",
       detail: "Design, build & create",
     },
     {
       number: "04",
-      title: "Refine & Support",
+      title: "Review & Deliver",
       description:
-        "We review progress, make improvements, and support the next stage of work.",
+        "We make agreed revisions and hand over the finished work.",
       detail: "Review, iteration & continuity",
     },
   ] as ApproachStage[],
@@ -278,25 +285,25 @@ export const APPROACH_CONTENT = {
 
 export const WHY_CONTENT = {
   eyebrow: "WHY SOLVINGODDS",
-  headlineLines: ["Creative perspective.", "Practical solutions."],
+  headlineLines: ["Why Work", "With Us?"],
   principles: [
     {
       number: "01",
-      title: "Built Around Your Needs",
+      title: "A Scope That Fits",
       description:
-        "We begin with your goals instead of forcing every project into the same solution.",
+        "Choose a single deliverable or a full project.",
     },
     {
       number: "02",
-      title: "Clarity at Every Step",
+      title: "Clear Review Points",
       description:
-        "We value straightforward communication and a process that is easy to follow.",
+        "You know when to expect drafts and give feedback.",
     },
     {
       number: "03",
-      title: "Work Directly With the Founder",
+      title: "Direct Contact",
       description:
-        "You work directly with the studio founder from the first conversation through review and handover.",
+        "Our founder stays involved from the first call to handover.",
     },
   ] as PrincipleItem[],
   media: {
@@ -310,51 +317,51 @@ export const WHY_CONTENT = {
 
 export const FAQ_CONTENT = {
   eyebrow: "COMMON QUESTIONS",
-  headlineLines: ["Good questions.", "Clear answers."],
+  headlineLines: ["Frequently Asked", "Questions."],
   items: [
     {
       id: "faq-01",
       question: "Can you redesign my existing website?",
       answer:
-        "Yes. We review your existing site, discuss what needs to improve, and decide together what content, structure, or features are worth keeping.",
+        "Yes. We review what works, what needs to change and which features to keep.",
     },
     {
       id: "faq-02",
       question: "How long does a project take?",
       answer:
-        "Timing depends on the scope, content readiness, and feedback. We agree on milestones and review points before work begins.",
+        "It depends on scope, content and feedback. We agree on dates before we start.",
     },
     {
       id: "faq-03",
       question: "How will we work together?",
       answer:
-        "You work directly with the studio founder. We agree on priorities together and share work at clear points so your feedback can shape the result.",
+        "Our founder is your point of contact. You review the work at agreed milestones.",
     },
     {
       id: "faq-04",
       question: "How do revisions work?",
       answer:
-        "We agree on review rounds and what they cover before work begins. If feedback changes the scope, we discuss what that means for the project before proceeding.",
+        "We agree on revision rounds upfront and discuss any extra work with you first.",
     },
     {
       id: "faq-05",
       question: "Can you help after the website launches?",
       answer:
-        "Yes. Tell us what ongoing updates or support you need and we can agree on a plan that fits your site.",
+        "Yes. We agree on maintenance tasks and support terms separately for each site.",
     },
     {
       id: "faq-06",
       question: "Can I hire SolvingOdds for one service?",
       answer:
-        "Yes. You can work with us on website design and development or social media and creative services, or combine the two around a shared goal.",
+        "Yes. You can hire us for a single task, such as a redesign or a set of social graphics.",
     },
   ] as FaqItem[],
 };
 
 export const FINAL_CTA_CONTENT = {
   eyebrow: "HAVE A PROJECT IN MIND?",
-  headlineLines: ["Let's build something", "meaningful."],
+  headlineLines: ["Let's Discuss", "Your Project."],
   description:
-    "Have a website that needs a fresh perspective or a brand that deserves a stronger digital presence? Let's talk.",
-  ctaLabel: "Start a Conversation",
+    "Bring your idea or client brief to a 15-minute call.",
+  ctaLabel: "Book a Discovery Call",
 };

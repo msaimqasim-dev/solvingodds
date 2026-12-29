@@ -100,7 +100,7 @@ export function FAQ() {
             </h2>
 
             <p className="mt-6 max-w-sm text-[0.95rem] leading-[1.65] text-[#A8AEA8]">
-              Straightforward answers about our services, how projects run, and what to expect when we work together.
+              Find out about timing, revisions and support.
             </p>
 
             <SiteLink

@@ -16,7 +16,7 @@ export const CONTACT_SERVICE_OPTIONS: ContactServiceOption[] = [
   },
   {
     value: "social-media-services",
-    label: "Social Media & Creative Services",
+    label: "Graphic Design & Social Media",
   },
   {
     value: "multiple-services",
@@ -66,21 +66,21 @@ export function contactPath(service?: ContactServiceValue | string): string {
 
 export const CONTACT_PAGE = {
   seo: {
-    title: "Contact Us | SolvingOdds",
+    title: "Contact the Studio | SolvingOdds",
     description:
-      "Talk to SolvingOdds about a website build, redesign, or social media and creative project.",
+      "Contact SolvingOdds about a local business website, graphic design, social media management or white-label design and development for your agency.",
   },
   hero: {
     eyebrow: "GET IN TOUCH",
-    headlineLines: ["Good things start", "with a conversation."],
+    headlineLines: ["Contact", "SolvingOdds."],
     description:
-      "Tell us about the website you want to build or redesign, or the creative work your brand needs.",
+      "Send our founder a project brief or ask about white-label support.",
   },
   form: {
     eyebrow: "PROJECT INQUIRY",
     heading: "Tell us about your project.",
     description:
-      "Share a few details, and we'll have a better understanding of how we can help.",
+      "Include your goals and any deadlines.",
     submitLabel: "Send Inquiry",
     submittingLabel: "Sending Inquiry...",
     privacyNotice:
@@ -88,28 +88,28 @@ export const CONTACT_PAGE = {
   },
   faq: {
     eyebrow: "BEFORE YOU REACH OUT",
-    headlineLines: ["Helpful details", "before you write."],
+    headlineLines: ["Inquiry", "Questions."],
     description:
-      "Quick answers to help you share the right context when starting an inquiry.",
+      "Here’s what to include in your message.",
     items: [
       {
         question: "What information should I include in my inquiry?",
         answer:
-          "Share which service you are interested in, a short overview of your business, and what you would like to accomplish. If you already have a website or active social accounts relevant to the request, you are welcome to mention them.",
+          "Describe your business, what you need and your timeline. Include any relevant website or social links.",
       },
       {
         question: "Can I inquire about more than one service?",
         answer:
-          "Yes. Choose Multiple Services in the form dropdown and briefly note which combination of web design and development and social media and creative services you would like to discuss.",
+          "Yes. Choose Multiple Services and list the work you need.",
       },
       {
         question: "Can I discuss a website redesign?",
         answer:
-          "Yes. Select Web Design & Development, include your current website URL if available, and describe what is not working today or what you would like the redesigned website to achieve.",
+          "Yes. Select Web Design & Development and tell us what you’d change about your current site.",
       },
       {
         question: "What happens after I send an inquiry?",
-        answer: "We review what you share and use your reply address to discuss the project and agree on a practical next step.",
+        answer: "Our founder reviews your inquiry and replies by email to discuss next steps.",
       },
     ],
   },

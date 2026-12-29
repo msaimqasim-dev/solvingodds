@@ -26,15 +26,15 @@ export interface AboutApproachStage {
 
 export const ABOUT_PAGE = {
   seo: {
-    title: "About Us | SolvingOdds",
+    title: "About Our Founder-Led Studio | SolvingOdds",
     description:
-      "Meet SolvingOdds, a founder-led independent digital studio for web design, development, and creative social media work.",
+      "Meet the small independent studio behind SolvingOdds. Work directly with our founder on websites, graphic design, social media or white-label agency projects.",
   },
   hero: {
     eyebrow: "ABOUT SOLVINGODDS",
-    headlineLines: ["Different perspectives.", "One purpose."],
+    headlineLines: ["A Small Studio.", "Founder-Led."],
     description:
-      "SolvingOdds is a founder-led independent digital studio. We work directly with clients to design modern websites and create purposeful digital content.",
+      "SolvingOdds is an independent digital studio. We design and build websites and create branded content for local businesses and agencies.",
     image: {
       src: "/images/about/hero-creative-team.webp",
       alt: "Creative team meeting in a modern studio",
@@ -44,11 +44,11 @@ export const ABOUT_PAGE = {
     } as MediaAsset,
   },
   story: {
-    eyebrow: "OUR STORY",
-    headlineLines: ["Built around solving", "what matters."],
+    eyebrow: "WORKING TOGETHER",
+    headlineLines: ["Direct access", "to our founder."],
     paragraphs: [
-      "We built SolvingOdds around direct collaboration. You work with the founder to define the goals, shape the creative direction, and review the work as it develops.",
-      "We start by listening to what your business needs. Then we agree on a scope, make the work visible at each stage, and keep communication straightforward.",
+      "You share your brief with the founder, who stays involved through delivery. Together, we agree on what to make, when to review it and what it will cost.",
+      "Design and development happen together. We check how layouts work in a browser and flag technical requirements before you approve the design.",
     ],
     primaryImage: {
       src: "/images/about/story-brainstorming.webp",
@@ -67,15 +67,15 @@ export const ABOUT_PAGE = {
   },
   expertise: {
     eyebrow: "OUR EXPERTISE",
-    headlineLines: ["Different disciplines.", "Shared direction."],
+    headlineLines: ["What we", "deliver."],
     items: [
       {
         number: "01",
         slug: "web-design-development",
         title: "Web Design & Development",
-        discipline: "DIGITAL EXPERIENCES",
+        discipline: "WEBSITES",
         description:
-          "Digital experiences that combine thoughtful design, intuitive usability, and modern development.",
+          "New sites, redesigns and custom frontend builds, with backend work scoped per project.",
         href: servicePath("web-design-development"),
         image: {
           src: "/images/about/expertise-web-development.webp",
@@ -88,10 +88,10 @@ export const ABOUT_PAGE = {
       {
         number: "02",
         slug: "social-media-services",
-        title: "Social Media & Creative Services",
-        discipline: "BRAND COMMUNICATION",
+        title: "Graphic Design & Social Media",
+        discipline: "GRAPHICS & CONTENT",
         description:
-          "Creative content, visual communication, and social media management for a consistent online presence.",
+          "Branded graphics, content calendars and social media management.",
         href: servicePath("social-media-services"),
         image: {
           src: "/images/about/expertise-social-production.webp",
@@ -105,33 +105,33 @@ export const ABOUT_PAGE = {
   },
   principles: {
     eyebrow: "OUR PRINCIPLES",
-    headlineLines: ["Thoughtful work starts", "with a clear direction."],
+    headlineLines: ["What you", "can expect."],
     items: [
       {
         number: "01",
-        title: "Clarity",
+        title: "Clear requirements",
         description:
-          "We believe good solutions begin with understanding the challenge and communicating clearly.",
+          "We agree on deliverables and deadlines with you.",
       },
       {
         number: "02",
-        title: "Creativity",
+        title: "Personal attention",
         description:
-          "We bring thoughtful ideas and fresh perspectives to the work we do.",
+          "Our founder reviews your feedback and helps resolve open questions.",
       },
       {
         number: "03",
-        title: "Purpose",
+        title: "White-label support",
         description:
-          "We focus on solutions that fit the needs of the people and businesses we support.",
+          "For agency projects, we work confidentially under your brand.",
       },
     ] as AboutPrinciple[],
   },
   approach: {
-    eyebrow: "HOW WE THINK",
-    headlineLines: ["A simpler way", "forward."],
+    eyebrow: "OUR PROCESS",
+    headlineLines: ["From brief", "to handover."],
     intro:
-      "Website and creative projects follow four stages, with clear decisions and review points agreed together.",
+      "You’ll know what to provide and when to review the work.",
     image: {
       src: "/images/about/approach-planning.webp",
       alt: "Technical plan beside a tablet and laptop",
@@ -142,40 +142,40 @@ export const ABOUT_PAGE = {
     stages: [
       {
         number: "01",
-        title: "Listen & Understand",
+        title: "Share the brief",
         description:
-          "We begin by listening closely to your goals, existing setup, and the specific challenge you want to address.",
+          "Tell us about your audience, goals and existing materials.",
         cue: "Context & Goals",
       },
       {
         number: "02",
-        title: "Explore & Plan",
+        title: "Set the scope",
         description:
-          "We weigh practical approaches, define the scope together, and set out clear priorities and next steps.",
+          "We agree on tasks, deadlines and review dates.",
         cue: "Direction & Scope",
       },
       {
         number: "03",
-        title: "Create & Execute",
+        title: "Review drafts",
         description:
-          "We design, develop, or create content and share the work with you for feedback at agreed milestones.",
+          "You give feedback on designs, working pages or sample posts.",
         cue: "Focused Delivery",
       },
       {
         number: "04",
-        title: "Refine & Support",
+        title: "Approve delivery",
         description:
-          "We review the work carefully, adjust where needed, and stay aligned as your priorities evolve.",
+          "We make final revisions and confirm any ongoing support.",
         cue: "Review & Continuity",
       },
     ] as AboutApproachStage[],
   },
   cta: {
     eyebrow: "WORK WITH US",
-    headlineLines: ["Let's build something", "meaningful."],
+    headlineLines: ["Tell us about", "your project."],
     description:
-      "Have a challenge, an idea, or a project in mind? Tell us what you're working on.",
-    label: "Let's Talk",
+      "Send a short brief and any deadlines.",
+    label: "Contact Us",
     href: "/contact",
   },
 };

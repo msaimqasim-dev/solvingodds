@@ -23,15 +23,15 @@ export function ServiceProcess({
             {overview ? "OUR APPROACH" : "HOW WE WORK"}
           </EditorialTag>
           <span className="service-index">
-            {overview ? "A SHARED WAY FORWARD" : "[03] THE PROCESS"}
+            {overview ? "PROJECT STAGES" : "[03] THE PROCESS"}
           </span>
         </div>
         <EditorialHeading
           id="service-process-heading"
           lines={
             overview
-              ? ["From understanding", "to execution."]
-              : ["Clear steps.", "Considered execution."]
+              ? ["How we", "work."]
+              : ["Your project", "in four steps."]
           }
           className="mt-10"
         />

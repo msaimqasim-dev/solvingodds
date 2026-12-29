@@ -28,12 +28,12 @@ export function getValidExternalProjectUrl(liveUrl: string): string | null {
 }
 
 export const SELECTED_WORK_SECTION = {
-  eyebrow: "SELECTED WORK",
-  headlineLines: ["A little of what", "we can create."],
+  eyebrow: "PORTFOLIO",
+  headlineLines: ["Selected", "Work."],
   description:
-    "A selection of website concepts exploring creative design, thoughtful user experiences, and modern frontend development.",
+    "Three concept websites. Explore each live demo.",
   metaLabel: "CONCEPT PROJECTS (03)",
-  note: "Explore the live concept websites to see our approach to web design and frontend development.",
+  note: "Open a demo to try the site on your device.",
 };
 
 export const DEMO_PROJECTS: DemoProject[] = [
@@ -43,7 +43,7 @@ export const DEMO_PROJECTS: DemoProject[] = [
     title: "MAVRYO",
     category: "Web Design & Development",
     summary:
-      "A creative agency concept with a responsive service and work showcase, editorial case studies, and an interactive website audit demo.",
+      "An agency site with case studies and an interactive website audit demo.",
     image: "/images/projects/mavryo.webp",
     imageAlt:
       "MAVRYO desktop and mobile homepages showing the agency headline and interactive audit demo",
@@ -58,7 +58,7 @@ export const DEMO_PROJECTS: DemoProject[] = [
     title: "Meridian Estate",
     category: "Web Design & Development",
     summary:
-      "A boutique Lahore property studio concept with an editorial property gallery, featured listings, advisory services, and a viewing inquiry flow.",
+      "A property gallery with featured listings and a viewing inquiry form.",
     image: "/images/projects/meridian-estate.webp",
     imageAlt:
       "Meridian Estate desktop and mobile homepages showing an architectural photo gallery and property browsing action",
@@ -72,7 +72,7 @@ export const DEMO_PROJECTS: DemoProject[] = [
     title: "LittleCare",
     category: "Web Design & Development",
     summary:
-      "A pediatric clinic concept that helps families explore care services, meet the sample care team, prepare for a visit, and find the appointment inquiry form.",
+      "A pediatric clinic site where families can explore services and request an appointment.",
     image: "/images/projects/littlecare.webp",
     imageAlt:
       "LittleCare desktop and mobile homepages showing pediatric care information and an appointment inquiry action",

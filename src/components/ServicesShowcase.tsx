@@ -6,6 +6,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { SERVICES_CONTENT } from "../data/homepageContent";
 import { prefersReducedMotion } from "../utils/smoothScroll";
 import { EditorialImage } from "./ui/EditorialImage";
+import { AGENCY_CONTENT, BOOKING_URL } from "../data/homepageContent";
 import { EditorialTag } from "./ui/EditorialTag";
 import { KineticButton } from "./ui/KineticButton";
 import { SiteLink } from "./ui/SiteLink";
@@ -420,20 +421,33 @@ export function ServicesShowcase() {
           <div className="service-bottom-divider divider-draw h-px w-full bg-white/15" />
         </div>
 
-        {/* Bottom Services Section Action Strip */}
-        <div className="mt-10 flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-sm text-[#A8AEA8]">
-            Available as standalone engagements or coordinated cross-service
-            support.
-          </p>
-          <KineticButton
-            label="Explore Services"
-            href="/services"
-            variant="outlineOnDark"
-            size="sm"
-            ariaLabel="Explore all SolvingOdds services"
-          />
-        </div>
+        <aside aria-labelledby="agency-heading" className="mt-10 grid items-start gap-6 lg:grid-cols-12 lg:gap-8">
+          <div className="lg:col-span-6">
+            <EditorialTag tone="dark">{AGENCY_CONTENT.eyebrow}</EditorialTag>
+            <h3 id="agency-heading" className="heading-service mt-5 text-balance text-white">
+              {AGENCY_CONTENT.heading}
+            </h3>
+            <p className="type-body mt-4 max-w-xl text-[#A8AEA8]">
+              {AGENCY_CONTENT.description}
+            </p>
+          </div>
+          <div className="lg:col-span-6 lg:pl-12">
+            <ul className="mb-5 grid gap-2 text-sm text-white/90">
+              {AGENCY_CONTENT.capabilities.map((item) => (
+                <li key={item} className="flex gap-3">
+                  <span aria-hidden="true" className="text-[#B7F536]">+</span>
+                  {item}
+                </li>
+              ))}
+            </ul>
+            <KineticButton
+              label={AGENCY_CONTENT.ctaLabel}
+              href={BOOKING_URL}
+              variant="outlineOnDark"
+              size="sm"
+            />
+          </div>
+        </aside>
       </div>
     </section>
   );

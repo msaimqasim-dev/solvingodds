@@ -15,12 +15,12 @@ export function RelatedServices({ currentSlug }: { currentSlug: string }) {
         <div className="service-section-top">
           <EditorialTag tone="light">EXPLORE OUR OTHER SERVICE</EditorialTag>
           <span className="service-index">
-            DIFFERENT SKILLS. ONE DIRECTION.
+            SOLVINGODDS
           </span>
         </div>
         <EditorialHeading
           id="related-services-heading"
-          lines={["Explore our other", "studio discipline."]}
+          lines={["Other", "services."]}
           className="mt-10"
         />
         <div className="related-services-grid">

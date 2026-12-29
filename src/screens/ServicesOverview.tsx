@@ -19,7 +19,7 @@ export function ServicesOverview() {
         description={SERVICES_OVERVIEW.description}
         image={SERVICES_OVERVIEW.image}
         position="70% center"
-        ctaLabel="Explore Our Expertise"
+        ctaLabel="View Services"
         ctaHref="#service-collection"
       />
 
@@ -32,13 +32,13 @@ export function ServicesOverview() {
           <div className="service-section-top">
             <EditorialTag tone="light">WHAT WE DO</EditorialTag>
             <span className="service-index">
-              FOCUSED EXPERTISE. CONNECTED THINKING.
+              BUSINESSES & AGENCIES
             </span>
           </div>
           <div className="services-overview-intro-layout">
             <EditorialHeading
               id="expertise-intro-heading"
-              lines={["The right expertise", "for your next move."]}
+              lines={["Choose your", "services."]}
             />
             <p data-reveal className="type-lead service-prose">
               {SERVICES_OVERVIEW.introduction}

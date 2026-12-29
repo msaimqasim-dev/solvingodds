@@ -58,58 +58,58 @@ export const SERVICES: Record<string, Service> = {
     slug: "web-design-development",
     title: "Web Design & Development",
     shortTitle: "Web Design & Development",
-    discipline: "DIGITAL EXPERIENCES",
+    discipline: "WEBSITES",
     eyebrow: "WEB DESIGN & DEVELOPMENT",
-    heroHeadline: "Web experiences that work beautifully.",
-    heroLines: ["Web experiences", "that work", "beautifully."],
+    heroHeadline: "Websites for local businesses.",
+    heroLines: ["Websites for", "local businesses."],
     heroDescription:
-      "We design and develop modern websites that bring together thoughtful visuals, intuitive user experiences, and dependable functionality.",
+      "We design and build custom sites that help customers understand your services and contact you.",
     heroImage: photo("web/hero-developer", "Developer working at a curved monitor"),
     heroPosition: "60% center",
     overview: {
       image: photo("overview-web-development", "Laptop displaying code in a modern workspace"),
-      headline: "Digital experiences built with purpose.",
+      headline: "Make it easy to get in touch.",
       description:
-        "Thoughtfully designed and developed websites that combine clear user experiences, responsive layouts, and modern functionality.",
+        "From a first website to a full redesign, we build pages that work on phones, tablets and desktops.",
       label: "Explore Web Services",
       capabilities: [
-        "Website Design & Redesign",
-        "Website Development",
-        "Responsive Web Experiences",
+        "Website Design",
+        "Website Redesign",
         "UI/UX Design",
+        "Custom Frontend Development",
       ],
     },
     introduction: {
-      headline: ["More than a website.", "A considered experience."],
+      headline: ["Plan your site", "around your customers."],
       description:
-        "Your website is where people get to know your business. We bring structure, design, and development together to make that experience clear, useful, and unmistakably yours.",
+        "What do visitors need to know before they call, request a quote or send an inquiry?",
       approach:
-        "We start with your audience, content, and business goals, then shape a digital experience around them. From the first navigation sketch to the final responsive build, every decision has a purpose.",
+        "We use those questions to plan your pages. For agency work, we can also build from approved designs under your brand.",
       image: photo("web/introduction-laptop", "People reviewing a business plan on a laptop"),
     },
     offerings: [
       {
-        title: "Website Design & Redesign",
+        title: "Website Design",
         description:
-          "New websites and redesigns built around your brand identity, content, and business goals. We develop layouts, typography, and visual direction that help visitors understand your business and find their next step.",
+          "We turn your content and brand materials into page layouts that explain what you do.",
         image: photo("web/offering-website-design", "Design workspace with color swatches"),
       },
       {
-        title: "Website Development",
+        title: "Website Redesign",
         description:
-          "Development of modern, functional websites with maintainable code and responsive layouts. We translate the agreed design into a working experience with considered navigation and the functionality your project requires.",
+          "We review your current site, keep useful content and update the layout and navigation.",
         image: photo("web/offering-development", "People pointing at code on a laptop screen"),
-      },
-      {
-        title: "Responsive Web Experiences",
-        description:
-          "Websites designed to deliver a consistent experience across desktop, tablet, and mobile devices. Content, imagery, and interactions adapt to the screen rather than simply shrinking a desktop layout.",
-        image: photo("web/offering-responsive", "Laptop and smartphone in a modern workspace"),
       },
       {
         title: "UI/UX Design",
         description:
-          "Thoughtful interfaces, intuitive navigation, and clear content structures that make websites easier to use. We consider user journeys and important actions so the experience stays focused and understandable.",
+          "We map the steps from browsing services to sending an inquiry, then design the menus, buttons and forms.",
+        image: photo("web/offering-responsive", "Laptop and smartphone in a modern workspace"),
+      },
+      {
+        title: "Custom Frontend Development",
+        description:
+          "We turn approved designs into responsive pages. Backend development, integrations and ongoing support are scoped separately for each project.",
         image: photo("web/offering-ui-ux", "Person designing on a tablet with a stylus"),
       },
     ],
@@ -117,219 +117,220 @@ export const SERVICES: Record<string, Service> = {
       {
         title: "Discover",
         description:
-          "Understand your audience, brand, existing content, and what the website needs to achieve.",
+          "Review your audience, content and goals.",
       },
       {
         title: "Structure & Design",
         description:
-          "Map the content, define user journeys, and establish the visual direction together.",
+          "Agree on the site map and page layouts.",
       },
       {
         title: "Develop",
         description:
-          "Build responsive layouts and the agreed functionality with a maintainable foundation.",
+          "Build pages and connect any agreed integrations.",
       },
       {
         title: "Test & Refine",
         description:
-          "Review across screen sizes, test key interactions, and refine the details before handover.",
+          "Test menus, forms and layouts before handover.",
       },
     ],
-    benefitsHeadline: ["Thoughtful design.", "Everyday usefulness."],
+    benefitsHeadline: ["How visitors", "use your site."],
     benefits: [
       {
-        title: "A clearer first impression",
+        title: "Understand your offer",
         description:
-          "A coherent visual identity and content hierarchy help people understand who you are and what you offer.",
+          "Headings and images show visitors what you do at a glance.",
       },
       {
-        title: "Easier to find the next step",
+        title: "Find your services",
         description:
-          "Considered navigation and clear calls to action make exploring your services and getting in touch more straightforward.",
+          "Clear menus help customers reach the right page.",
       },
       {
-        title: "Built for real-world use",
+        title: "Contact you on mobile",
         description:
-          "Responsive layouts and maintainable development give your website a practical foundation as your needs change.",
+          "Readable forms and easy-to-tap links make inquiries simpler on phones.",
       },
     ],
     faqs: [
       {
-        question: "What types of websites can SolvingOdds build?",
+        question: "What websites do you build?",
         answer:
-          "We design and develop business and service-led websites. We discuss your content, functionality, and audience before defining the right scope.",
+          "We build business websites, service pages and portfolio sites.",
       },
       {
         question: "Can you redesign an existing website?",
         answer:
-          "Yes. We can review an existing website and plan a redesign around your current goals, content, brand, and functionality. What can be retained depends on the existing setup.",
+          "Yes. Send your link and tell us what you want to keep or change.",
       },
       {
         question: "Will my website work on mobile devices?",
         answer:
-          "Yes. Responsive layouts are part of our web design and development approach, with content and interactions considered across desktop, tablet, and mobile screens.",
+          "Yes. We test layouts and interactions on mobile, tablet and desktop.",
       },
       {
-        question: "Can you help with both design and development?",
+        question: "Can you handle backend work and integrations?",
         answer:
-          "Yes. We offer both website design and website development, alongside UI/UX design and responsive web experiences. These can be coordinated as one engagement.",
+          "Depending on the project, yes. We agree on the features, systems and scope before development.",
       },
       {
-        question: "How do we start a website project?",
+        question: "Do you offer maintenance after launch?",
         answer:
-          "Start with a conversation about your business, audience, existing website if you have one, and what you want to create. We then define the requirements and practical next steps together.",
+          "Yes, by agreement. We define the updates, support and costs for your site separately.",
       },
     ],
     cta: {
-      headline: ["Have a website in mind?", "Let's build it."],
+      headline: ["Planning a", "website?"],
       description:
-        "Tell us what your website needs to do. We will help you find a clear direction for the design, development, and experience.",
-      label: "Discuss Your Website",
+        "Send your brief or a link to your current site.",
+      label: "Send a Website Inquiry",
     },
     seo: {
-      title: "Web Design & Development | SolvingOdds",
+      title: "Custom Web Design & Development | SolvingOdds",
       description:
-        "Website design and redesign, modern web development, responsive web experiences, and UI/UX design built around your business by SolvingOdds.",
+        "Website design, redesign, UI/UX and custom frontend development for local businesses and agencies. Ask about white-label builds and project-specific integrations.",
     },
   },
   "social-media-services": {
     id: "service-02",
     number: "02",
     slug: "social-media-services",
-    title: "Social Media & Creative Services",
-    shortTitle: "Social Media & Creative Services",
-    discipline: "BRAND COMMUNICATION",
-    eyebrow: "SOCIAL MEDIA & CREATIVE SERVICES",
-    heroHeadline: "Make your brand part of the conversation.",
-    heroLines: ["Make your brand", "part of the", "conversation."],
+    title: "Graphic Design & Social Media",
+    shortTitle: "Graphic Design & Social Media",
+    discipline: "GRAPHICS & CONTENT",
+    eyebrow: "GRAPHIC DESIGN & SOCIAL MEDIA",
+    heroHeadline: "Graphics and social media content.",
+    heroLines: ["Graphics and", "social media", "content."],
     heroDescription:
-      "We help businesses create, manage, and maintain a consistent social media presence through thoughtful content, creative design, and structured account management.",
+      "We create branded visuals, plan content and manage posts for your business or agency clients.",
     heroImage: photo("social/hero-production", "Video production equipment in a modern studio"),
     heroPosition: "65% center",
     overview: {
       image: photo("overview-social-production", "Behind-the-scenes video production setup"),
-      headline: "A stronger presence starts with a clear strategy.",
+      headline: "Keep your posts consistent.",
       description:
-        "Social media management, creative content, and visual communication that help businesses maintain a consistent and engaging presence.",
-      label: "Explore Social Media & Creative Services",
+        "Get graphics, captions and a posting schedule that fit your brand and channels.",
+      label: "Explore Design Services",
       capabilities: [
-        "Social Media Management",
-        "Content Creation & Strategy",
         "Graphic Design",
         "Social Media Design",
+        "Branded Visual Content",
+        "Content Creation & Planning",
+        "Social Media Management",
       ],
     },
     introduction: {
-      headline: ["A clear voice.", "A consistent presence."],
+      headline: ["A plan for", "your social channels."],
       description:
-        "Showing up online should feel like an extension of your business. We connect content planning, creative execution, and account management to give your social presence a considered direction.",
+        "Share your brand guidelines, existing posts and upcoming announcements.",
       approach:
-        "We get to know your brand and audience before creating content themes and a practical workflow. Ideas, visuals, reviews, and publishing are organized around a shared understanding of your goals.",
+        "We agree on themes, formats and a review schedule. You can manage publishing yourself or include it in the project.",
       image: photo("social/introduction-planning", "Person preparing marketing plans on a laptop"),
     },
     offerings: [
       {
         title: "Social Media Management",
         description:
-          "Support with organizing, managing, and maintaining business social media accounts. We establish a practical posting and review workflow so your communication stays coordinated and consistent.",
+          "We organize approved posts and publish them on the channels we agree to manage.",
         image: photo("social/offering-management", "Person working with a content planner"),
       },
       {
-        title: "Content Creation & Strategy",
+        title: "Content Creation & Planning",
         description:
-          "Social media content designed to communicate your message and support a consistent brand presence. We shape content ideas, copy, and visual direction around your audience and agreed content themes.",
+          "We plan topics, write captions and build a calendar around your business updates.",
         image: photo("social/offering-content", "Camera operator working on set"),
       },
       {
         title: "Graphic Design",
         description:
-          "Branded graphics and visual content created for social media platforms. Layouts, typography, and imagery work together to make posts recognizable and appropriate for each format.",
+          "We create branded visual content, from service graphics to promotional announcements.",
         image: photo("social/offering-graphic-design", "Designer working at a computer"),
       },
       {
         title: "Social Media Design",
         description:
-          "We design recognizable post layouts and visual templates that fit your brand and the platforms you use.",
+          "We adapt post layouts and templates to each platform so your text and images fit.",
         image: photo("social/offering-strategy", "Team discussing printed charts"),
       },
     ],
     process: [
       {
-        title: "Understand the Brand",
+        title: "Review Your Brand",
         description:
-          "Get to know your business, voice, audience, existing accounts, and communication goals.",
+          "Review your accounts, brand assets and audience.",
       },
       {
         title: "Plan Content",
         description:
-          "Define content themes, creative direction, and a posting approach that fits your needs.",
+          "Choose topics, formats and posting dates.",
       },
       {
         title: "Create & Review",
         description:
-          "Develop copy and visuals, then review the content together before publication.",
+          "Share designs and captions for approval.",
       },
       {
         title: "Publish & Refine",
         description:
-          "Coordinate agreed publishing, review the work, and refine the direction as needs evolve.",
+          "Publish agreed posts and adjust upcoming content with you.",
       },
     ],
-    benefitsHeadline: ["Less disconnected.", "More unmistakably you."],
+    benefitsHeadline: ["What changes", "for your business."],
     benefits: [
       {
-        title: "One recognizable brand voice",
+        title: "Recognizable graphics",
         description:
-          "Consistent visual direction and communication help your social presence feel connected to the business behind it.",
+          "Customers see the same colors, typography and style across channels.",
       },
       {
-        title: "Purpose behind every post",
+        title: "Timely posts",
         description:
-          "Defined content themes make it easier to communicate useful messages instead of creating isolated posts without direction.",
+          "A calendar gives you time to prepare for launches and seasonal updates.",
       },
       {
-        title: "A more organized workflow",
+        title: "Simpler approvals",
         description:
-          "A structured approach to planning, reviews, and publishing gives everyone a clearer understanding of what happens next.",
+          "Review copy and graphics together before posts go live.",
       },
     ],
     faqs: [
       {
-        question: "What social media and creative services do you provide?",
+        question: "Can I order graphics only?",
         answer:
-          "Our services include social media management, content creation, graphic design, and social media strategy. We can combine these around the needs of your business.",
+          "Yes. Send your brief, brand assets and the sizes you need.",
       },
       {
         question: "Can you create content for my existing accounts?",
         answer:
-          "Yes. We can work with your existing business accounts and brand assets. We first review your current content and agree on a direction, formats, and review process.",
+          "Yes. We review your current posts and use your existing brand assets.",
       },
       {
         question: "Can you manage ongoing social media posting?",
         answer:
-          "Yes. Social media management can include organizing and maintaining ongoing posting. Platforms, responsibilities, and the publishing approach are agreed as part of the scope.",
+          "Yes. We agree on channels, posting frequency and approvals upfront.",
       },
       {
-        question: "Do you provide branded graphics?",
+        question: "Do you work with agencies?",
         answer:
-          "Yes. We design social media graphics and visual content around your brand identity, message, and the formats required for the agreed platforms.",
+          "Yes. We can supply white-label graphics and social posts under your agency’s brand.",
       },
       {
-        question: "How does the social media process begin?",
+        question: "What should I send first?",
         answer:
-          "We start by understanding your business, brand voice, audience, and current accounts. From there, we define content priorities and a practical plan for creating, reviewing, and publishing.",
+          "Share your social profiles, a few sample posts and any upcoming dates.",
       },
     ],
     cta: {
-      headline: ["Let's create a stronger", "social presence."],
+      headline: ["Need graphics", "or social posts?"],
       description:
-        "Bring us your brand, your ideas, and what you want to say. Let's give your social media a thoughtful, consistent direction.",
-      label: "Discuss Your Social Presence",
+        "Tell us which channels you use and what you want to share.",
+      label: "Send a Design Inquiry",
     },
     seo: {
-      title: "Social Media & Creative Services | SolvingOdds",
+      title: "Graphic Design & Social Media | SolvingOdds",
       description:
-        "Social media management, content creation, branded graphic design, and social media strategy for a consistent business presence with SolvingOdds.",
+        "Graphic design, branded visuals, content planning and social media management for businesses and white-label agency projects.",
     },
   },
 
@@ -341,45 +342,45 @@ export const serviceForHomeId = (id: string) =>
   SERVICE_LIST.find((service) => service.id === id);
 
 export const SERVICES_OVERVIEW = {
-  eyebrow: "OUR EXPERTISE",
-  heroHeadline: "Different challenges. One place for solutions.",
-  heroLines: ["Different challenges.", "One place for", "solutions."],
+  eyebrow: "OUR SERVICES",
+  heroHeadline: "Websites, graphics & social media.",
+  heroLines: ["Websites,", "graphics &", "social media."],
   description:
-    "We design and develop modern websites and create purposeful social content for businesses that want a clearer digital presence.",
+    "We build custom websites and create branded content for local businesses. Agencies can hire us under their own name.",
   image: photo("overview-team", "Team reviewing data on a laptop"),
   introduction:
-    "A website that feels right. A social presence with direction. Work with us on either discipline or bring both together around one clear goal.",
+    "Start with the work you need today. We can redesign a single page, build a site or plan a month of social posts.",
   process: [
     {
       title: "Discover",
       description:
-        "Understand your business, current challenges, and what you want to achieve.",
+        "Share your brief, audience and goals.",
     },
     {
       title: "Plan",
       description:
-        "Define a focused direction, the scope of support, and practical next steps.",
+        "Agree on deliverables and review dates.",
     },
     {
-      title: "Execute",
+      title: "Create",
       description:
-        "Bring the plan to life through thoughtful design, development, and creative work.",
+        "Review designs, working pages or draft posts.",
     },
     {
       title: "Refine",
       description:
-        "Review the work together, make improvements, and support what comes next.",
+        "Approve revisions and receive the finished work.",
     },
   ],
   cta: {
-    headline: ["Let's work on", "what's next."],
+    headline: ["Discuss your", "project."],
     description:
-      "Tell us about your goals, and let's explore how SolvingOdds can support your business.",
-    label: "Start a Conversation",
+      "Share a brief or ask which service fits.",
+    label: "Contact Us",
   },
   seo: {
-    title: "Web Design & Creative Services | SolvingOdds",
+    title: "Web Design, Graphic Design & Social Media | SolvingOdds",
     description:
-      "Explore website design, redesign, development, and social media and creative services from SolvingOdds.",
+      "Explore custom web development, graphic design and social media management from our founder-led studio for local businesses and white-label agency partners.",
   },
 };

@@ -4,7 +4,7 @@ import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { contactPath } from "../data/contact";
-import { FINAL_CTA_CONTENT, SERVICES_CONTENT } from "../data/homepageContent";
+import { BOOKING_URL, FINAL_CTA_CONTENT, SERVICES_CONTENT } from "../data/homepageContent";
 import { prefersReducedMotion } from "../utils/smoothScroll";
 import { EditorialTag } from "./ui/EditorialTag";
 import { KineticButton } from "./ui/KineticButton";
@@ -114,7 +114,7 @@ export function FinalCTA() {
           <div className="cta-fade flex flex-wrap items-center gap-4 lg:col-span-6 lg:justify-end">
             <KineticButton
               label={FINAL_CTA_CONTENT.ctaLabel}
-              href="/contact"
+              href={BOOKING_URL}
               variant="dark"
               size="lg"
             />
@@ -125,7 +125,7 @@ export function FinalCTA() {
         <div className="cta-fade mt-14 border-t border-[#151817]/20 pt-6 sm:mt-18">
           <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
             <span className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.15em] text-[#151817]/65">
-              SELECT A FOCUS TO BEGIN
+              PREFER TO WRITE?
             </span>
 
             <div className="flex flex-wrap gap-x-6 gap-y-2">

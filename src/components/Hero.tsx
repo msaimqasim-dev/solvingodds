@@ -145,7 +145,7 @@ export function Hero() {
         </div>
 
         {/* Oversized Editorial Headline (Single H1 on Page) */}
-        <h1 className="heading-hero mt-6 max-w-[18ch] text-white sm:mt-7 lg:max-w-none">
+        <h1 className="heading-hero mt-6 text-balance text-white sm:mt-7">
           {HERO_CONTENT.headlineLines.map((line, index) => (
             <span key={line} className="line-mask">
               <span className="hero-line line-inner">
@@ -168,13 +168,19 @@ export function Hero() {
             {HERO_CONTENT.description}
           </p>
 
-          <div className="hero-body flex flex-wrap items-center gap-3.5 lg:col-span-6 lg:justify-end">
-            <KineticButton
-              label={HERO_CONTENT.primaryCta.label}
-              href={HERO_CONTENT.primaryCta.href}
-              variant="accent"
-              size="md"
-            />
+          <div className="hero-body flex flex-wrap items-start gap-3.5 lg:col-span-6 lg:justify-end">
+            <div>
+              <KineticButton
+                label={HERO_CONTENT.primaryCta.label}
+                href={HERO_CONTENT.primaryCta.href}
+                variant="accent"
+                size="md"
+                className="max-[360px]:px-3"
+              />
+              <p className="mt-2 text-center text-xs text-white/80">
+                Free consultation. No obligation.
+              </p>
+            </div>
             <KineticButton
               label={HERO_CONTENT.secondaryCta.label}
               href={HERO_CONTENT.secondaryCta.href}

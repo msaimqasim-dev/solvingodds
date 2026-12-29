@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { BRAND, NAV_ITEMS } from "../data/homepageContent";
+import { BOOKING_URL, BRAND, NAV_ITEMS } from "../data/homepageContent";
 import { SERVICE_LIST, servicePath } from "../data/services";
 import { setScrollLocked } from "../utils/smoothScroll";
 import { BrandMark } from "./ui/BrandMark";
@@ -245,8 +245,8 @@ export function Header({ pathname }: { pathname: string }) {
           {/* Desktop Primary CTA */}
           <div className="hidden items-center lg:flex">
             <KineticButton
-              label="Let's Talk"
-              href="/contact"
+              label="Book a Call"
+              href={BOOKING_URL}
               variant={isLightBar ? "dark" : "accent"}
               size="sm"
             />
@@ -440,12 +440,12 @@ export function Header({ pathname }: { pathname: string }) {
             </div>
 
             <SiteLink
-              href="/contact"
+              href={BOOKING_URL}
               tabIndex={menuOpen ? 0 : -1}
               onClick={handleMobileNavigate}
               className="flex h-13 w-full items-center justify-between rounded-[2px] bg-[#B7F536] px-5 text-[0.9rem] font-semibold text-[#151817] transition-colors hover:bg-[#c5f85a]"
             >
-              <span>Let's Talk</span>
+              <span>Book a Call</span>
               <svg
                 viewBox="0 0 14 14"
                 fill="none"

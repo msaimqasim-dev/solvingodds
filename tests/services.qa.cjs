@@ -9,33 +9,33 @@ const web3FormsEndpoint = "https://api.web3forms.com/submit";
 const routes = [
   {
     path: "/",
-    headline: "Design that stands out. Development that delivers.",
-    title: "SolvingOdds — Independent Digital Studio | Web Design & Development",
+    headline: "Your Partner in Design, Development & Growth.",
+    title: "SolvingOdds | Independent Digital Studio for Businesses & Agencies",
   },
   {
     path: "/services",
-    headline: "Different challenges. One place for solutions.",
-    title: "Web Design & Creative Services | SolvingOdds",
+    headline: "Websites, graphics & social media.",
+    title: "Web Design, Graphic Design & Social Media | SolvingOdds",
   },
   {
     path: "/services/web-design-development",
-    headline: "Web experiences that work beautifully.",
-    title: "Web Design & Development | SolvingOdds",
+    headline: "Websites for local businesses.",
+    title: "Custom Web Design & Development | SolvingOdds",
   },
   {
     path: "/services/social-media-services",
-    headline: "Make your brand part of the conversation.",
-    title: "Social Media & Creative Services | SolvingOdds",
+    headline: "Graphics and social media content.",
+    title: "Graphic Design & Social Media | SolvingOdds",
   },
   {
     path: "/about",
-    headline: "Different perspectives. One purpose.",
-    title: "About Us | SolvingOdds",
+    headline: "A Small Studio. Founder-Led.",
+    title: "About Our Founder-Led Studio | SolvingOdds",
   },
   {
     path: "/contact",
-    headline: "Good things start with a conversation.",
-    title: "Contact Us | SolvingOdds",
+    headline: "Contact SolvingOdds.",
+    title: "Contact the Studio | SolvingOdds",
   },
 ];
 routes.push({ path: "/privacy-policy", headline: "Privacy Policy", title: "Privacy Policy | SolvingOdds" });
@@ -177,6 +177,14 @@ async function loadImages(page) {
     assert.equal(await page.locator(".service-row").count(), 2);
     assert.equal(await page.locator(".work-card").count(), 3);
     assert.equal(await page.locator('main a[href="#"]').count(), 0);
+    const booking = "https://calendly.com/solvingodds/discovery-call";
+    for (const label of ["Book a Call", "Book a 15-Min Discovery Call", "Discuss a Partnership", "Book a Discovery Call"]) {
+      const link = page.getByRole("link", { name: label, exact: true });
+      assert.equal(await link.getAttribute("href"), booking);
+      assert.equal(await link.getAttribute("target"), "_blank");
+      assert.match(await link.getAttribute("rel"), /noopener noreferrer/);
+    }
+    assert.equal(await page.getByRole("link", { name: "View Our Work", exact: true }).getAttribute("href"), "#work");
     for (const card of await page.locator(".work-card").all()) {
       const anchor = card.locator("a[href^='http']");
       if ((await anchor.count()) > 0) {
@@ -376,7 +384,7 @@ async function loadImages(page) {
       .click();
     await page.waitForTimeout(150);
     const lastMobileLink = page
-      .locator('#mobile-navigation-drawer a[href="/contact"]')
+      .locator('#mobile-navigation-drawer a[target="_blank"]')
       .last();
     await lastMobileLink.focus();
     await page.keyboard.press("Tab");
